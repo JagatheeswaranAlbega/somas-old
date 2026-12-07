@@ -1,0 +1,139 @@
+BIRIYANI > BIRIYANI > Chicken Biryani (58647763)
+
+Chicken Biryani
+8.99
+Please select the meal choice
+Required
+Choose 1
+On Its Own
+Regular Fries & 330ml Coke Can
+2.50
+Regular Fries & 330ml Diet Coke Can
+2.50
+Regular Fries & 330ml Cherry Coke Can
+2.50
+Regular Fries & 330ml Zero Sugar Coke Can
+2.50
+Regular Fries & 330ml Pepsi Can
+2.50
+Regular Fries & 330ml Pepsi Max Can
+2.50
+Regular Fries & 330ml Cherry Pepsi Can
+2.50
+Regular Fries & 330ml Diet Pepsi Can
+2.50
+Regular Fries & 330ml Pepsi Cream Soda Can
+2.50
+Regular Fries & 330ml Dr Pepper Can
+2.50
+Regular Fries & 330ml Dr Pepper Cherry Crush Can
+2.50
+Regular Fries & 330ml Miranda Orange Can
+2.50
+Regular Fries & 330ml Miranda Strawberry Can
+2.50
+Regular Fries & 330ml Fanta Orange Can
+2.50
+Regular Fries & 330ml Fanta Lemon Can
+2.50
+Regular Fries & 330ml Fanta Fruit Twist Can
+2.50
+Regular Fries & 330ml Sprite Can
+2.50
+Regular Fries & 330ml 7up Can
+2.50
+Regular Fries & 330ml Irn Bru Can
+2.50
+Regular Fries & 330ml Ginger Beer
+2.50
+Regular Fries & 330ml Tango Apple Can
+2.50
+Regular Fries & 330ml Tango Starwberry Smash Can
+2.50
+Regular Fries & 330ml Tango Orange Can
+2.50
+Regular Fries & 330ml Rio Tropical
+2.50
+Regular Fries & 500ml Bottle Of Water
+2.50
+Please select the extra drinks if required 
+Optional
+330ml Coke Can
+1.50
+330ml Diet Coke Can
+1.50
+330ml Cherry Coke Can
+1.50
+330ml Zero Sugar Coke Can
+1.50
+330ml Pepsi Can
+1.50
+330ml Pepsi Max Can
+1.50
+330ml Cherry Pepsi Can
+1.50
+330ml Diet Pepsi Can
+1.50
+330ml Pepsi Cream Soda Can
+1.50
+330ml Dr Pepper Can
+1.50
+330ml Dr Pepper Cherry Crush Can
+1.50
+330ml Miranda Orange Can
+1.50
+330ml Miranda Strawberry Can
+1.50
+330ml Fanta Orange Can
+1.50
+330ml Fanta Lemon Can
+1.50
+330ml Fanta Fruit Twist Can
+1.50
+330ml Sprite Can
+1.50
+330ml 7up Can
+1.50
+330ml Irn Bru Can
+1.50
+330ml Ginger Beer
+1.50
+330ml Tango Apple Can
+1.50
+330ml Tango Starwberry Smash Can
+1.50
+330ml Tango Orange Can
+1.50
+330ml Rio Tropical
+1.50
+500ml Monster Mango
+2.50
+500ml Monster Energy Ultra
+2.50
+500ml Monster Energy
+2.50
+500ml Bottle Of Water
+1.00
+250ml Red Bull
+2.00
+1.5ltr Bottle Of Coke
+2.50
+1.5ltr Bottle Of Diet Coke
+2.50
+1.5ltr Bottle Of Pepsi
+2.50
+1.5ltr Bottle Of Pepsi Max
+2.50
+1.5ltr Bottle Of Diet Pepsi
+2.50
+1.5ltr Bottle Of Fanta
+2.50
+1.5ltr Bottle Of Sprite
+2.50
+1.5ltr Bottle Of 7up
+2.50
+1.5ltr Bottle Of Tango Orange
+2.79
+1
+ADD
+8.99

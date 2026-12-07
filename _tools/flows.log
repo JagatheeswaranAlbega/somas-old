@@ -1,0 +1,251 @@
+desktop STEPFAIL checkout locator.click: Timeout 5000ms exceeded.
+desktop FLOW done
+mobile STEPFAIL cat locator.click: Timeout 5000ms exceeded.
+mobile STEPFAIL checkout locator.click: Timeout 5000ms exceeded.
+mobile FLOW done
+desktop ITEM 10" Margherita Pizza
+desktop ITEM 12" Margherita Pizza
+desktop ITEM 15" Margherita Pizza
+desktop ITEM 10" Hawaiian Pizza
+desktop ITEM 12" Hawaiian Pizza
+desktop ITEM 15" Hawaiian Pizza
+desktop retry 10" Pepperoni Passion Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" Pepperoni Passion Pizza
+desktop retry 12" Pepperoni Passion Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" Pepperoni Passion Pizza
+desktop retry 15" Pepperoni Passion Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" Pepperoni Passion Pizza
+desktop retry 10" Veggie Supreme Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" Veggie Supreme Pizza
+desktop retry 12" Veggie Supreme Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" Veggie Supreme Pizza
+desktop retry 15" Veggie Supreme Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" Veggie Supreme Pizza
+desktop retry 10" Veggie Bat Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" Veggie Bat Pizza
+desktop retry 12" Veggie Bat Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" Veggie Bat Pizza
+desktop retry 15" Veggie Bat Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" Veggie Bat Pizza
+desktop retry 10" Kebab Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" Kebab Pizza
+desktop retry 12" Kebab Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" Kebab Pizza
+desktop retry 15" Kebab Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" Kebab Pizza
+desktop retry 10" Bbq Lover Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" Bbq Lover Pizza
+desktop retry 12" Bbq Lover Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" Bbq Lover Pizza
+desktop retry 15" Bbq Lover Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" Bbq Lover Pizza
+desktop retry 10" Chicago Special Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" Chicago Special Pizza
+desktop retry 12" Chicago Special Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" Chicago Special Pizza
+desktop retry 15" Chicago Special Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" Chicago Special Pizza
+desktop retry 10" Chicken Supreme Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" Chicken Supreme Pizza
+desktop retry 12" Chicken Supreme Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" Chicken Supreme Pizza
+desktop retry 15" Chicken Supreme Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" Chicken Supreme Pizza
+desktop retry 10" Sea Food Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" Sea Food Pizza
+desktop ITEM 12" Sea Food Pizza
+desktop ITEM 15" Sea Food Pizza
+desktop retry 10" American Hot Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" American Hot Pizza
+desktop retry 12" American Hot Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" American Hot Pizza
+desktop retry 15" American Hot Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" American Hot Pizza
+desktop retry 10" New Yorker Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" New Yorker Pizza
+desktop retry 12" New Yorker Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" New Yorker Pizza
+desktop retry 15" New Yorker Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" New Yorker Pizza
+desktop retry 10" Meaty Feast Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" Meaty Feast Pizza
+desktop retry 12" Meaty Feast Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" Meaty Feast Pizza
+desktop retry 15" Meaty Feast Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" Meaty Feast Pizza
+desktop retry 10" Farmhouse Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" Farmhouse Pizza
+desktop retry 12" Farmhouse Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" Farmhouse Pizza
+desktop retry 15" Farmhouse Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" Farmhouse Pizza
+desktop retry 10" Create Your Own Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 10" Create Your Own Pizza
+desktop retry 12" Create Your Own Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 12" Create Your Own Pizza
+desktop retry 15" Create Your Own Pizza locator.click: Timeout 8000ms exceeded.
+desktop ITEM 15" Create Your Own Pizza
+desktop retry Garlic Baguette locator.click: Timeout 8000ms exceeded.
+desktop ITEM Garlic Baguette
+desktop retry Garlic Baguette With Cheese locator.click: Timeout 8000ms exceeded.
+desktop ITEM Garlic Baguette With Cheese
+desktop retry Half Pounder Burger locator.click: Timeout 8000ms exceeded.
+desktop ITEM Half Pounder Burger
+desktop retry Double Fillet Burger locator.click: Timeout 8000ms exceeded.
+desktop ITEM Double Fillet Burger
+desktop retry Fillet Burger locator.click: Timeout 8000ms exceeded.
+desktop ITEM Fillet Burger
+desktop ITEM Peri-Peri Burger
+desktop retry Veggie Burger locator.click: Timeout 8000ms exceeded.
+desktop ITEM Veggie Burger
+desktop ITEM Quarter Pounder Burger
+desktop ITEM Chicken Steak Burger
+desktop retry Tower Burger locator.click: Timeout 8000ms exceeded.
+desktop ITEM Tower Burger
+desktop ITEM Kebab Burger
+desktop retry Fish Burger locator.click: Timeout 8000ms exceeded.
+desktop ITEM Fish Burger
+desktop ITEM Cheese Burger
+desktop ITEM Chicken Doner Kebab Wrap
+desktop retry Chicken Doner Kebab locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chicken Doner Kebab
+desktop retry Donner Meat with Chips locator.click: Timeout 8000ms exceeded.
+desktop ITEM Donner Meat with Chips
+desktop retry Lamb Doner Kebab locator.click: Timeout 8000ms exceeded.
+desktop ITEM Lamb Doner Kebab
+desktop retry Lamb Doner Kebab Wrap locator.click: Timeout 8000ms exceeded.
+desktop ITEM Lamb Doner Kebab Wrap
+desktop retry Mixed Doner Kebab locator.click: Timeout 8000ms exceeded.
+desktop ITEM Mixed Doner Kebab
+desktop retry Mixed Doner Kebab Wrap locator.click: Timeout 8000ms exceeded.
+desktop ITEM Mixed Doner Kebab Wrap
+desktop retry Chicken Wrap locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chicken Wrap
+desktop ITEM Chicken Wrap Meal
+desktop retry BBQ Wrap locator.click: Timeout 8000ms exceeded.
+desktop ITEM BBQ Wrap
+desktop ITEM BBQ Wrap Meal
+desktop retry Sweet Chilli Wrap locator.click: Timeout 8000ms exceeded.
+desktop ITEM Sweet Chilli Wrap
+desktop retry Sweet Chilli Wrap Meal locator.click: Timeout 8000ms exceeded.
+desktop ITEM Sweet Chilli Wrap Meal
+desktop retry Veggie Wrap locator.click: Timeout 8000ms exceeded.
+desktop ITEM Veggie Wrap
+desktop ITEM Veggie Wrap Meal
+desktop ITEM Peri Peri Wrap
+desktop ITEM Peri Peri Wrap Meal
+desktop retry Salad And Chips Wrap locator.click: Timeout 8000ms exceeded.
+desktop ITEM Salad And Chips Wrap
+desktop retry Salad And Chips Wrap Meal locator.click: Timeout 8000ms exceeded.
+desktop ITEM Salad And Chips Wrap Meal
+desktop retry Kebab Wrap locator.click: Timeout 8000ms exceeded.
+desktop ITEM Kebab Wrap
+desktop ITEM Kebab Wrap Meal
+desktop retry Mini Wrap locator.click: Timeout 8000ms exceeded.
+desktop ITEM Mini Wrap
+desktop ITEM Mini Wrap Meal
+desktop retry Mixed Donner Wrap locator.click: Timeout 8000ms exceeded.
+desktop ITEM Mixed Donner Wrap
+desktop ITEM Mixed Donner Wrap Meal
+desktop retry MOZZARELLA STICKS 4 locator.click: Timeout 8000ms exceeded.
+desktop ITEM MOZZARELLA STICKS 4
+desktop retry GARLIC MUSHROOMS 8 locator.click: Timeout 8000ms exceeded.
+desktop ITEM GARLIC MUSHROOMS 8
+desktop retry ONION RINGS 6 locator.click: Timeout 8000ms exceeded.
+desktop ITEM ONION RINGS 6
+desktop retry CHILLY CHEESE BITES 6 locator.click: Timeout 8000ms exceeded.
+desktop ITEM CHILLY CHEESE BITES 6
+desktop retry RUGULAR CHIPS locator.click: Timeout 8000ms exceeded.
+desktop ITEM RUGULAR CHIPS
+desktop ITEM LARGE CHIPS
+desktop ITEM CHEESE CHIPS
+desktop retry WEDGES locator.click: Timeout 8000ms exceeded.
+desktop ITEM WEDGES
+desktop ITEM RUGULAR DUST
+desktop retry LARGE DUST locator.click: Timeout 8000ms exceeded.
+desktop ITEM LARGE DUST
+desktop retry SALAD MEDIUM locator.click: Timeout 8000ms exceeded.
+desktop ITEM SALAD MEDIUM
+desktop retry SPICY RICE locator.click: Timeout 8000ms exceeded.
+desktop ITEM SPICY RICE
+desktop retry CORN ON COP locator.click: Timeout 8000ms exceeded.
+desktop ITEM CORN ON COP
+desktop retry CORN ON GRILLED locator.click: Timeout 8000ms exceeded.
+desktop ITEM CORN ON GRILLED
+desktop retry APPLE 🍎 PIE locator.click: Timeout 8000ms exceeded.
+desktop ITEM APPLE 🍎 PIE
+desktop retry BEANS locator.click: Timeout 8000ms exceeded.
+desktop ITEM BEANS
+desktop ITEM COLESLOW
+desktop retry GARLIC BAGUETTE locator.click: Timeout 8000ms exceeded.
+desktop ITEM GARLIC BAGUETTE
+desktop ITEM GARLIC BAGUETTE WITH CHEES
+desktop retry Chee Slice locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chee Slice
+desktop retry Mutton Kothu Barotta locator.click: Timeout 8000ms exceeded.
+desktop ITEM Mutton Kothu Barotta
+desktop retry Chicken Kothu Barotta locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chicken Kothu Barotta
+desktop retry Veg Kothu Barotta locator.click: Timeout 8000ms exceeded.
+desktop ITEM Veg Kothu Barotta
+desktop retry Egg Kothu Barotta locator.click: Timeout 8000ms exceeded.
+desktop ITEM Egg Kothu Barotta
+desktop retry Mutton Devil locator.click: Timeout 8000ms exceeded.
+desktop ITEM Mutton Devil
+desktop retry Mutton Pirattal locator.click: Timeout 8000ms exceeded.
+desktop ITEM Mutton Pirattal
+desktop retry Mutton Curry locator.click: Timeout 8000ms exceeded.
+desktop ITEM Mutton Curry
+desktop retry Mutton Fry locator.click: Timeout 8000ms exceeded.
+desktop ITEM Mutton Fry
+desktop retry Chicken Curry locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chicken Curry
+desktop retry Butter Chicken locator.click: Timeout 8000ms exceeded.
+desktop ITEM Butter Chicken
+desktop retry Chicken 65 locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chicken 65
+desktop retry Chicken Devil locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chicken Devil
+desktop retry Chicken Fry locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chicken Fry
+desktop retry Chilly Chicken locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chilly Chicken
+desktop retry Chicken Lolly Pop locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chicken Lolly Pop
+desktop retry Naan & chicken curry locator.click: Timeout 8000ms exceeded.
+desktop ITEM Naan & chicken curry
+desktop retry Egg Gravy locator.click: Timeout 8000ms exceeded.
+desktop ITEM Egg Gravy
+desktop retry Egg Masala locator.click: Timeout 8000ms exceeded.
+desktop ITEM Egg Masala
+desktop retry Prawn Curry locator.click: Timeout 8000ms exceeded.
+desktop ITEM Prawn Curry
+desktop retry Prawn With Aubergine locator.click: Timeout 8000ms exceeded.
+desktop ITEM Prawn With Aubergine
+desktop retry Naan 2 locator.click: Timeout 8000ms exceeded.
+desktop ITEM Naan 2
+desktop retry MASALA DOSA (2pcs locator.click: Timeout 8000ms exceeded.
+desktop ITEM MASALA DOSA (2pcs
+desktop retry PLAIN DOSA (3pcs) locator.click: Timeout 8000ms exceeded.
+desktop ITEM PLAIN DOSA (3pcs)
+desktop retry Naan locator.click: Timeout 8000ms exceeded.
+desktop ITEM Naan
+desktop retry Curd rice locator.click: Timeout 8000ms exceeded.
+desktop ITEM Curd rice
+desktop retry Mutton Roll locator.click: Timeout 8000ms exceeded.
+desktop ITEM Mutton Roll
+desktop retry Chicken Roll locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chicken Roll
+desktop retry Somas Special Biryani locator.click: Timeout 8000ms exceeded.
+desktop ITEM Somas Special Biryani
+desktop retry Prawn Biryani locator.click: Timeout 8000ms exceeded.
+desktop ITEM Prawn Biryani
+desktop ITEM Chicken Biryani
+desktop ITEM Mutton Biryani
+desktop ITEM Vegetable Biryani
+desktop ITEM Mushroom Biryani
+desktop retry Mutton Fried Rice locator.click: Timeout 8000ms exceeded.
+desktop ITEM Mutton Fried Rice
+desktop retry Chicken Fried Rice locator.click: Timeout 8000ms exceeded.
+desktop ITEM Chicken Fried Rice
+desktop retry Veg Fried Rice locator.click: Timeout 8000ms exceeded.

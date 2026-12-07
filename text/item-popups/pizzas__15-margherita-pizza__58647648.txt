@@ -1,0 +1,87 @@
+PIZZAS > Margherita Pizza > 15" Margherita Pizza (58647648)
+
+15" Margherita Pizza
+12.99
+Please select the extra toppings
+Optional
+Sun Dried Tomato
+3.50
+Fresh Tomato
+3.50
+Aubergine
+3.50
+Garlic
+3.50
+Mushroom
+3.50
+Onion
+3.50
+Sweet Corn
+3.50
+Green Olives
+3.50
+Mix Peppers
+3.50
+Pineapple
+3.50
+Roasted Courgette
+3.50
+Steam Broccoli
+3.50
+Donor Meat
+3.50
+Meatballs
+3.50
+Beef
+3.50
+Sausage
+3.50
+Hot Dog
+3.50
+Pepperoni
+3.50
+Salami
+3.50
+Turkey
+3.50
+Ham
+3.50
+Chicken
+3.50
+Prawns
+3.50
+Tuna
+3.50
+Anchovies
+3.50
+Calamari
+3.50
+Garlic Oil
+3.50
+Chips
+3.50
+Pine Nuts
+3.50
+Rocket Salad
+3.50
+Olive Oil
+3.50
+Please select the extras, if required
+Optional
+Extra Cheese
+1.00
+BBQ Dip
+0.50
+Garlic Mayo Dip
+0.50
+Sweet Chilli Dip
+0.50
+Ketchup Dip
+0.50
+Chilli Dip
+0.50
+Burger Dip
+0.50
+1
+ADD
+12.99

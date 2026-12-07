@@ -1,0 +1,189 @@
+{
+  "live_tracking": true,
+  "show_phone_number_prefix_in_profile": true,
+  "show_live_chat_option": true,
+  "HUBBOT_ENABLED": true,
+  "HUBBOT_ERROR_LOG_ENABLED": true,
+  "HUBBOT_EVENT_LOG_ENABLED": false,
+  "show_powered_by_foodhub_logo": true,
+  "show_home_screen_gallery": false,
+  "show_advance_home_screen": false,
+  "advanced_category_image": false,
+  "show_menu_column_view_type": false,
+  "app_fallback_web_view": false,
+  "show_international_phonenumber": true,
+  "show_apple_pay": false,
+  "show_google_pay": false,
+  "apple_pay_payment_gateway": "checkout",
+  "google_pay_payment_gateway": "checkout",
+  "show_offer_tab_option": false,
+  "show_franchise_home_as_simple_takeaway_listing": false,
+  "show_instant_checkout": true,
+  "show_quick_guest_checkout": true,
+  "show_collection_switch_from_delivery": true,
+  "show_password_login_in_magic": false,
+  "show_magic_link": true,
+  "show_guest_login": true,
+  "show_google_recaptcha_for_app": true,
+  "show_additionalInfo_into_comments": true,
+  "should_add_multiple_bogo_items_by_default": false,
+  "enable_locate_us_page": false,
+  "single_takeaway_redirect": false,
+  "item_min_max_qty_enable": true,
+  "show_google_pay_for_web": true,
+  "show_adyen_google_pay": false,
+  "show_adyen_apple_pay": false,
+  "upsell_frequency": 2,
+  "upsell_max_count_per_order": 5,
+  "upsell_basket_frequency": 1,
+  "upsell_basket_max_count_per_order": 1,
+  "is_inline_upsell": true,
+  "show_adyen_google_pay_for_web": true,
+  "show_adyen_apple_pay_for_web": true,
+  "show_adyen_google_pay_for_app": true,
+  "show_adyen_apple_pay_for_app": true,
+  "show_gift_card_in_basket": false,
+  "set_asap_order_type_first": false,
+  "isV3_5FeatureEnabled": true,
+  "supported_cards": {
+    "GOOGLE_PAY": {
+      "1": [
+        "MASTERCARD",
+        "VISA"
+      ],
+      "2": [
+        "INTERAC",
+        "MASTERCARD",
+        "VISA"
+      ],
+      "3": [
+        "AMEX",
+        "DISCOVER",
+        "MASTERCARD",
+        "VISA"
+      ],
+      "4": [
+        "DISCOVER",
+        "MASTERCARD",
+        "VISA"
+      ],
+      "7": [
+        "AMEX",
+        "DISCOVER",
+        "INTERAC",
+        "MASTERCARD",
+        "VISA"
+      ]
+    },
+    "APPLE_PAY": {
+      "1": [
+        "MAESTRO",
+        "MASTERCARD",
+        "VISA"
+      ],
+      "2": [
+        "INTERAC",
+        "MAESTRO",
+        "MASTERCARD",
+        "VISA"
+      ],
+      "3": [
+        "AMEX",
+        "DISCOVER",
+        "MASTERCARD",
+        "VISA"
+      ],
+      "4": [
+        "DISCOVER",
+        "MASTERCARD",
+        "VISA"
+      ],
+      "7": [
+        "AMEX",
+        "DISCOVER",
+        "INTERAC",
+        "MASTERCARD",
+        "VISA",
+        "MAESTRO"
+      ]
+    }
+  },
+  "log_reCaptcha_web": true,
+  "show_google_social_login": true,
+  "show_facebook_social_login": true,
+  "show_password_login": true,
+  "show_forgot_password": true,
+  "master_apple_pay_checkout_web_support_available": true,
+  "master_apple_pay_adyen_web_support_available": true,
+  "master_google_pay_checkout_web_support_available": true,
+  "master_google_pay_adyen_web_support_available": true,
+  "master_apple_pay_checkout_app_support_available": true,
+  "master_apple_pay_adyen_app_support_available": true,
+  "master_google_pay_checkout_app_support_available": true,
+  "master_google_pay_adyen_app_support_available": true,
+  "new_order_tracking_flow": true,
+  "disable_password_login": true,
+  "phone_number_v2": true,
+  "show_new_menu_layout": false,
+  "show_alert_on_preorder_only_available_to_user": true,
+  "show_previous_order_items": true,
+  "show_quick_review_popup_for_dineIn": false,
+  "app_review_otp_emails": [
+    "cothor@foodhub.com",
+    "appuser@foodhub.com"
+  ],
+  "loyalty_add_to_wallet_config": {
+    "1": {
+      "enable": true
+    },
+    "2": {
+      "enable": true
+    },
+    "3": {
+      "enable": true
+    },
+    "4": {
+      "enable": true
+    },
+    "7": {
+      "enable": true
+    },
+    "189": {
+      "enable": true
+    }
+  },
+  "instant_checkout_config": {
+    "1": {
+      "delivery": false,
+      "collection": true
+    },
+    "2": {
+      "delivery": false,
+      "collection": true
+    },
+    "3": {
+      "delivery": false,
+      "collection": true
+    },
+    "4": {
+      "delivery": false,
+      "collection": true
+    },
+    "7": {
+      "delivery": false,
+      "collection": true
+    },
+    "189": {
+      "delivery": false,
+      "collection": true
+    }
+  },
+  "is_cart_availability_block_enabled": true,
+  "show_post_order_tip_master_toggle": true,
+  "show_recommended_items": true,
+  "show_stamp_card_loyalty": false,
+  "show_item_search": false,
+  "show_new_menu_layout_web": true,
+  "session_token_refresh_retry_fix": true,
+  "show_region_change_tooltip": false
+}

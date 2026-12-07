@@ -1,0 +1,67 @@
+WRAPS > Veggie Wrap > Veggie Wrap Meal (58647717)
+
+Veggie Wrap Meal
+7.49
+Please select the choice of salad
+Required
+Choose 1
+Salad
+No Salad
+Please select the choice of sauce
+Required
+Choose 1
+Ketchup
+Mayo
+Garlic Mayo
+Sweet Chilli Sauce
+Burger Sauce
+Chilli Sauce
+Bbq Sauce
+No Sauce
+Please select the extras, if required
+Optional
+Extra Cheese
+1.00
+BBQ Dip
+0.50
+Garlic Mayo Dip
+0.50
+Sweet Chilli Dip
+0.50
+Ketchup Dip
+0.50
+Chilli Dip
+0.50
+Burger Dip
+0.50
+Please select the choice of drink
+Required
+Choose 1
+330ml Coke Can
+330ml Diet Coke Can
+330ml Cherry Coke Can
+330ml Zero Sugar Coke Can
+330ml Pepsi Can
+330ml Pepsi Max Can
+330ml Cherry Pepsi Can
+330ml Diet Pepsi Can
+330ml Pepsi Cream Soda Can
+330ml Dr Pepper Can
+330ml Dr Pepper Cherry Crush Can
+330ml Miranda Orange Can
+330ml Miranda Strawberry Can
+330ml Fanta Orange Can
+330ml Fanta Lemon Can
+330ml Fanta Fruit Twist Can
+330ml Sprite Can
+330ml 7up Can
+330ml Irn Bru Can
+330ml Ginger Beer
+330ml Tango Apple Can
+330ml Tango Starwberry Smash Can
+330ml Tango Orange Can
+330ml Rio Tropical
+500ml Bottle Of Water
+1
+ADD
+7.49

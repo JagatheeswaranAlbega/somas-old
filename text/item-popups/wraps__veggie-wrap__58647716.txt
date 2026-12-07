@@ -1,0 +1,39 @@
+WRAPS > Veggie Wrap > Veggie Wrap (58647716)
+
+Veggie Wrap
+4.99
+Please select the choice of salad
+Required
+Choose 1
+Salad
+No Salad
+Please select the choice of sauce
+Required
+Choose 1
+Ketchup
+Mayo
+Garlic Mayo
+Sweet Chilli Sauce
+Burger Sauce
+Chilli Sauce
+Bbq Sauce
+No Sauce
+Please select the extras, if required
+Optional
+Extra Cheese
+1.00
+BBQ Dip
+0.50
+Garlic Mayo Dip
+0.50
+Sweet Chilli Dip
+0.50
+Ketchup Dip
+0.50
+Chilli Dip
+0.50
+Burger Dip
+0.50
+1
+ADD
+4.99

@@ -1,0 +1,13 @@
+const { chromium } = require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1440,height:900}});
+await p.goto('https://somasfoods.com/',{waitUntil:'load'});await p.waitForTimeout(5000);
+await p.locator('text=View Menu').first().click().catch(()=>{});await p.waitForTimeout(1000);
+await p.getByText('12" Margherita Pizza',{exact:true}).last().click();await p.waitForTimeout(2500);
+const info = await p.evaluate(()=>{const els=[...document.elementsFromPoint(1228,121)];return els.slice(0,6).map(e=>e.tagName+' .'+e.className+' role='+e.getAttribute('role')+' aria='+e.getAttribute('aria-label')+' testid='+e.getAttribute('data-testid'));});
+console.log(info.join('\n'));
+const dlg = await p.evaluate(()=>[...document.querySelectorAll('[role=dialog],[class*=modal],[class*=Modal],[class*=dialog]')].filter(e=>e.offsetParent||getComputedStyle(e).position==='fixed').map(e=>e.tagName+' .'+String(e.className).slice(0,80)).slice(0,10));
+console.log('DLG',dlg.join('\n'));
+await p.mouse.click(1228,121);await p.waitForTimeout(1000);
+console.log('ADD visible after X click:', await p.getByText(/^ADD/).first().isVisible().catch(()=>false));
+console.log('ADD count', await p.getByText(/^ADD/).count());
+await b.close();})();

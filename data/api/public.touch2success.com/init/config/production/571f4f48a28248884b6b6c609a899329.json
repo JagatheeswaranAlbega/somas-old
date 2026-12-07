@@ -1,0 +1,837 @@
+{
+  "api_version": "v2022_05_05",
+  "address_search": "postcode",
+  "region": {
+    "id": 1,
+    "name": "UK",
+    "time_zone": "Europe/London"
+  },
+  "country": {
+    "id": 1,
+    "name": "United Kingdom",
+    "code": 826,
+    "iso": "GB",
+    "syncInitialConfig": 0,
+    "alias": "united kingdom",
+    "tax_type": "EXCLUDED",
+    "customer_care_number": "+441782444282",
+    "phone_number_starts_with": "07,08,44",
+    "short_name": "UK",
+    "distance_type": "miles",
+    "phone_code": 44,
+    "iso3": "GBR",
+    "support_email": "",
+    "distance_label": "mi"
+  },
+  "currency": {
+    "id": 2,
+    "value": 1,
+    "name": "Pound",
+    "symbol": "£",
+    "iso": "GBP",
+    "currency_unit": "pence",
+    "sign": "£",
+    "currency_symbol": "&pound;",
+    "iso_alpha_code": "GBP",
+    "country_id": 1
+  },
+  "landing_page": "ordernow",
+  "extra_page": null,
+  "post_code": {
+    "fusion_reg_ex": "([a-z]{1}[a-y]{0,1}[0-9]{1,2})([ ]{0,})([0-9]{1}[a-z]{2}$)|([a-z]{1}[0-9]{1}[a-w]{1})([ ]{0,})([0-9]{1}[a-z]{2}$)|([a-z]{1}[a-y][0-9]{1}[a-y])([ ]{0,})([0-9]{1}[a-z]{2}$)|((gir)([ ]{0,})(0aa)$)|((bfpo)([ ]{0,})[0-9]{1,4}$)|((bfpo)([ ]{0,})(c/o([ ]{0,})[0-9]{1,3})$)|(([a-z]{4})([ ]{0,})(1zz)$)",
+    "reg_ex": "[a-zA-Z0-9 ]{2,45}$",
+    "min_length": "2",
+    "max_length": "45",
+    "message": "The :attribute format is invalid",
+    "available": true,
+    "name": "Postcode",
+    "keyboard": "NUMERIC"
+  },
+  "mobile": {
+    "message": "Valid mobile number required for :attribute",
+    "min_length": 10,
+    "max_length": 11,
+    "reg_ex": "^0[7|8|9]{1}[0-9]{9}$"
+  },
+  "phone": {
+    "message": "Valid phone number required for :attribute",
+    "min_length": 10,
+    "max_length": 14,
+    "reg_ex": "^0[1-9]{1}[0-9]{9,12}$"
+  },
+  "search": {
+    "name": "Enter your Postcode",
+    "type": "postcode",
+    "min_length": "3",
+    "max_length": "100",
+    "reg_ex": "^[a-zA-Z0-9 -.,&:_\\/]+$",
+    "message": "The :attribute format is invalid"
+  },
+  "house_number": {
+    "name": "Door No",
+    "available": true,
+    "min_length": "1",
+    "max_length": "100",
+    "reg_ex": "^(?!0+$)(?!0.0+$)([0-9a-zA-Z ]{1,}$|[0-9a-zA-Z]{1}[0-9a-zA-Z -.,&:_\\/]{0,}[0-9a-zA-Z]{1}$)",
+    "message": "The :attribute format is invalid"
+  },
+  "flat": {
+    "name": "Flat",
+    "available": true,
+    "min_length": 0,
+    "max_length": "100",
+    "reg_ex": "^[a-zA-Z0-9 -.,&:_\\/]+$",
+    "message": "The :attribute format is invalid"
+  },
+  "address_line1": {
+    "name": "Street",
+    "available": true,
+    "min_length": "1",
+    "max_length": "100",
+    "reg_ex": "^[a-zA-Z0-9 -.,&:_\\/]+$",
+    "message": "The :attribute format is invalid"
+  },
+  "address_line2": {
+    "name": "City",
+    "available": true,
+    "min_length": "1",
+    "max_length": "100",
+    "reg_ex": "^[a-zA-Z0-9 -.,&:_\\/]+$",
+    "message": "The :attribute format is invalid"
+  },
+  "area": {
+    "name": "State",
+    "available": false,
+    "min_length": "1",
+    "max_length": "100",
+    "reg_ex": "^[a-zA-Z0-9 -.,&:_\\/]+$",
+    "message": "The :attribute format is invalid"
+  },
+  "map": {
+    "latitude": "53.062790",
+    "longitude": "-2.202990",
+    "zoom_level": "3",
+    "available": false
+  },
+  "analytics": {
+    "gtm": "GTM-PCWKKR4",
+    "facebook_pixel": "449874532221917"
+  },
+  "social_media": {
+    "facebook": "https://www.facebook.com/Foodhub.co.uk/",
+    "twitter": "https://twitter.com/FoodhubUK",
+    "youtube": "https://www.youtube.com/channel/UC12E2pidPaspN8tWTvaRs-A",
+    "instagram": "https://www.instagram.com/foodhub.co.uk/"
+  },
+  "language": {
+    "default": {
+      "name": "English (United Kingdom)",
+      "code": "en-gb",
+      "default": true,
+      "title": "English (United Kingdom)"
+    },
+    "options": [
+      {
+        "name": "Chinese (Simplified)",
+        "code": "zh",
+        "title": "Chinese (Simplified)"
+      },
+      {
+        "name": "香港",
+        "code": "zh-hant",
+        "title": "Chinese (Traditional) (zh-Hant)"
+      },
+      {
+        "name": "English (United States)",
+        "code": "en-us",
+        "title": "English (United States)"
+      },
+      {
+        "name": "Espanol (Spanish)",
+        "code": "es",
+        "title": "Spanish"
+      }
+    ]
+  },
+  "self_signup": [
+    {
+      "id": "2761",
+      "name": "Ultimate Android POS",
+      "setupFee": "99",
+      "weeklyFee": "7",
+      "setupFeeDML": "150",
+      "weeklyFeeDML": "18",
+      "description": "<div><h5 class='small strong'>Ultimate Android POS</h5><p>An all-in-one cost-effective Android POS system (A920) that streamlines your operations. Manage online orders easily with our handheld system that has integrated payments.</p><p class='small'><span>Set Up Fee : £249</span></p><p class='small'><span>Weekly Rental : £25</span></p><p>3rd Party Payment Processing Fee (per transaction): 3.4% + 20p</p><ul class='planlists'><li><span>Fully integrated Touch Screen EPOS</span></li><li><span>Online, Telephone and In-store order management</span></li><li><span>3rd Party Integration for Payment Processing**</span></li><li><span>Manual orders and Table management</span></li><li><span>Dedicated 24/7 Phone Support</span></li><li><span>Foodhub Marketplace Listing</span></li></ul></div>"
+    },
+    {
+      "id": "2760",
+      "name": "Ultimate EPOS Package",
+      "setupFee": "125",
+      "weeklyFee": "12",
+      "setupFeeDML": "300",
+      "weeklyFeeDML": "23",
+      "description": "<div><h5 class='small strong'>Ultimate EPOS Package</h5><p>Manage your orders from one touch screen POS terminal that can handle online, over the phone or in-store orders. Whether you're taking orders, assigning drivers for delivery or managing reservations and tables - you can do it all with ease</p><p class='small'><span>Set Up Fee : £425</span></p><p class='small'><span>Weekly Rental : £35</span></p><p>3rd Party Payment Processing Fee (per transaction): 3.4% + 20p</p><ul class='planlists'><li><span>Branded website for online orders</span></li><li><span>3rd Party Integration for Payment Processing**</span></li><li><span>Orders automatically sent to wi-fi printer*</span></li><li><span>24/7 Chat Support</span></li><li><span>Foodhub Marketplace Listing</span></li></ul></div>"
+    }
+  ],
+  "address_template": {
+    "format": "No: <house_number>, ,<flat><address_line1>,<address_line2>\r\n<area>\r\n<country>\r\nZIP : <post_code>"
+  },
+  "ms_date_format": {
+    "long_format": {
+      "date": "F-d-Y",
+      "time": "HH:i:ss",
+      "date_time": "d/M/Y h:i:s A"
+    },
+    "short_format": {
+      "date": "d/m/Y",
+      "time": "HH:i:s",
+      "date_time": "d/m/Y HH:i:s"
+    }
+  },
+  "date_format": {
+    "long_format": {
+      "date": "DD/MM/YYYY",
+      "time": "H:mm",
+      "date_time": "DD/MM/YYYY H:mm"
+    },
+    "short_format": {
+      "date": "DD/MM/YY",
+      "time": "hh:mm A",
+      "date_time": "DD/MM/YY hh:mm A"
+    }
+  },
+  "municipality": {
+    "name": "Municipality",
+    "available": false,
+    "min_length": "1",
+    "max_length": "100",
+    "reg_ex": "^[a-zA-Z0-9 -.,&:_/]+$",
+    "message": "The :attribute format is invalid"
+  },
+  "neighborhood": {
+    "name": "State",
+    "available": false,
+    "min_length": "1",
+    "max_length": "100",
+    "reg_ex": "^[a-zA-Z0-9 -.,&:_/]+$",
+    "message": "The :attribute format is invalid"
+  },
+  "client_projects": {
+    "MY-TAKEAWAY": {
+      "coupon_avilable": [
+        "ALL"
+      ]
+    }
+  },
+  "sample_address": [
+    {
+      "house_number": "12",
+      "address_line1": "VictoriaParkRoad",
+      "address_line2": "Stoke-On-Trent",
+      "postcode": "ST66DX",
+      "latitude": "53.061129",
+      "longitude": "-2.204682"
+    },
+    {
+      "house_number": "13",
+      "address_line1": "PebbleView",
+      "address_line2": "Stoke-On-Trent",
+      "postcode": "ST65SB",
+      "latitude": "53.062759",
+      "longitude": "-2.206596"
+    },
+    {
+      "house_number": "31",
+      "flat": "PipsTraditionalSweetShop/4",
+      "address_line1": "MachineSt",
+      "address_line2": "Stoke-On-Trent",
+      "postcode": "ST66BT",
+      "latitude": "53.061141",
+      "longitude": "-2.207122"
+    },
+    {
+      "house_number": "21",
+      "address_line1": "ParkTerrace",
+      "address_line2": "Stoke-On-Trent",
+      "postcode": "ST66BP",
+      "latitude": "53.059871",
+      "longitude": "-2.207680"
+    },
+    {
+      "house_number": "23",
+      "address_line1": "ArthurSt",
+      "address_line2": "Stoke-On-Trent",
+      "postcode": "ST66BH",
+      "latitude": "53.060516",
+      "longitude": "-2.209354"
+    },
+    {
+      "house_number": "23",
+      "address_line1": "Tunstall",
+      "address_line2": "Stoke-On-Trent",
+      "postcode": "ST65EJ",
+      "latitude": "53.062591",
+      "longitude": "-2.211242"
+    },
+    {
+      "house_number": "23",
+      "address_line1": "Tunstall",
+      "address_line2": "Stoke-On-Trent",
+      "postcode": "ST65NZ",
+      "latitude": "53.062410",
+      "longitude": "-2.211564"
+    },
+    {
+      "house_number": "23",
+      "address_line1": "JayceanAve",
+      "address_line2": "Stoke-On-Trent",
+      "postcode": "ST65NJ",
+      "latitude": "53.064447",
+      "longitude": "-2.206833"
+    },
+    {
+      "house_number": "23",
+      "address_line1": "ClanwaySt",
+      "address_line2": "Stoke-On-Trent",
+      "postcode": "ST65UD",
+      "latitude": "53.063809",
+      "longitude": "-2.207895"
+    },
+    {
+      "house_number": "23",
+      "address_line1": "ButterfieldPl",
+      "address_line2": "Stoke-On-Trent",
+      "postcode": "ST66BA",
+      "latitude": "53.058103",
+      "longitude": "-2.208968"
+    }
+  ],
+  "promotion_campaigns": {
+    "opt_in_opt_out_sms": "NO",
+    "opt_in_opt_out_email": "NO"
+  },
+  "franchise_policy_clone": [
+    "GDPR - ALL PROMO",
+    "GDPR - SMS",
+    "GDPR - EMAIL",
+    "GDPR - PUSH NOTIFICATION",
+    "GDPR - FOODHUB - Terms and Conditions",
+    "GDPR - FOODHUB - Terms of use",
+    "GDPR - FOODHUB Privacy Policy",
+    "GDPR - ALL ALLERGY",
+    "GDPR - EMAIL",
+    "GDPR - PUSH NOTIFICATION",
+    "GDPR - SMS"
+  ],
+  "sms_provider": {
+    "provider": "5",
+    "from": "Foodhub",
+    "notificationService": "true"
+  },
+  "account_number": {
+    "min_length": 8,
+    "max_length": 8,
+    "pattern": "^[0-9]+$",
+    "code": {
+      "label": "Sort Code",
+      "min_length": 6,
+      "max_length": 6,
+      "pattern": "^[0-9]+$",
+      "required": true,
+      "fields": []
+    }
+  },
+  "payment_provider": {
+    "WALLET": false,
+    "BARCLEYS": false,
+    "SAGEPAY": false,
+    "CCAVENUE": false,
+    "PRO": false,
+    "OPTOMANY": false,
+    "STRIPE": false,
+    "BARCLAYS_EURO": false
+  },
+  "driver_tip": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "campaign": {
+    "campaignURL": "https://api-02.moengage.com/v1/",
+    "campaignApiKey": "TEc1N1hLSlJYSDA4TjJMNEtKUVVFSDZZOllQb1lPNjE1aUFfUVowaG9BLTQ1X0tWZw==",
+    "status": "ENABLED",
+    "campaignAppID": "LG57XKJRXH08N2L4KJQUEH6Y"
+  },
+  "universal_coupon": {
+    "status": "ENABLED"
+  },
+  "customer_masking": {
+    "proxy_phone": "07723429965",
+    "country_code": "GB",
+    "status": true
+  },
+  "partial_refund": {
+    "status": "ENABLED"
+  },
+  "global_tip": {
+    "status": "ENABLED"
+  },
+  "customer_phone_verification": {
+    "status": "DISABLED"
+  },
+  "password": {
+    "min_length": 7,
+    "max_length": 100
+  },
+  "address_components_mapping": {
+    "house_number": {
+      "map": [
+        [
+          "address_components.types.subpremise"
+        ],
+        [
+          "address_components.types.plus_code"
+        ],
+        [
+          "address_components.types.street_number"
+        ]
+      ]
+    },
+    "postcode": {
+      "map": [
+        [
+          "address_components.types.postal_code"
+        ]
+      ]
+    },
+    "town": {
+      "map": [
+        [
+          "address_components.types.postal_town"
+        ],
+        [
+          "address_components.types.locality"
+        ]
+      ]
+    },
+    "street": {
+      "map": [
+        [
+          "address_components.types.route"
+        ],
+        [
+          "address_components.types.locality"
+        ]
+      ]
+    },
+    "state": {
+      "map": [
+        [
+          "administrative_area_level_2",
+          "administrative_area_level_1"
+        ]
+      ]
+    },
+    "flat": {
+      "map": [
+        [
+          "address_components.types.subpremise"
+        ]
+      ]
+    },
+    "instructions": {
+      "map": [
+        [
+          "formatted_address"
+        ]
+      ]
+    }
+  },
+  "BASKET_ITEM_RECCOMENDATION": {
+    "status": "DISABLED"
+  },
+  "BEST_SELLING_ITEM_RECCOMENDATION": {
+    "status": "DISABLED"
+  },
+  "foodhub_wallet_display": {
+    "status": "ENABLED"
+  },
+  "snappy_integration_check": {
+    "status": "ENABLED"
+  },
+  "marketing_promotion_banner": {
+    "status": "DISABLED",
+    "url": null
+  },
+  "fh_list_takeaways_test_configuration": {
+    "postcodes": [
+      "AA11AA"
+    ],
+    "ips": [
+      "172.45.23.654.1",
+      "49.249.62.242",
+      "125.21.51.170",
+      "125.18.36.166",
+      "49.204.235.155",
+      "103.219.207.67",
+      "115.246.238.132"
+    ],
+    "email_suffix": [
+      "foodhub.com",
+      "touch2success.com"
+    ]
+  },
+  "address_2_0": {
+    "dynamic_fields": {
+      "House": [
+        {
+          "label": "HOUSE_DOOR_NO",
+          "required": true,
+          "type": "house_number",
+          "onEdit": false,
+          "reg_ex": "^(?!0+$)(?!0.0+$)([0-9a-zA-Z ]{1,}$|[0-9a-zA-Z]{1}[0-9a-zA-Z -.,&:_\\/]{0,}[0-9a-zA-Z]{1}$)"
+        },
+        {
+          "label": "STREET",
+          "type": "address_line1",
+          "required": true,
+          "onEdit": false
+        },
+        {
+          "label": "CITY",
+          "type": "address_line2",
+          "required": true,
+          "onEdit": false
+        },
+        {
+          "label": "POSTCODE",
+          "type": "postcode",
+          "onChangeCheck": true,
+          "required": true,
+          "onEdit": false
+        }
+      ],
+      "Apartment": [
+        {
+          "label": "HOUSE_DOOR_NO",
+          "required": true,
+          "type": "house_number",
+          "onEdit": false,
+          "reg_ex": "^(?!0+$)(?!0.0+$)([0-9a-zA-Z ]{1,}$|[0-9a-zA-Z]{1}[0-9a-zA-Z -.,&:_\\/]{0,}[0-9a-zA-Z]{1}$)"
+        },
+        {
+          "label": "APARTMENT_NAME",
+          "type": "apartment_name",
+          "required": false,
+          "onEdit": false
+        },
+        {
+          "label": "APT_UNIT_FLOOR",
+          "type": [
+            "suit_floor_door_no"
+          ],
+          "required": false,
+          "onEdit": false
+        },
+        {
+          "label": "BUILDING_NAME",
+          "type": "building_name",
+          "required": false,
+          "onEdit": false
+        },
+        {
+          "label": "ENTRY_CODE",
+          "type": "entry_code",
+          "required": false,
+          "onEdit": false
+        },
+        {
+          "label": "STREET",
+          "type": "address_line1",
+          "required": true,
+          "onEdit": false
+        },
+        {
+          "label": "CITY",
+          "type": "address_line2",
+          "required": true,
+          "onEdit": false
+        },
+        {
+          "label": "POSTCODE",
+          "type": "postcode",
+          "required": true,
+          "onChangeCheck": true,
+          "onEdit": false
+        }
+      ],
+      "Office": [
+        {
+          "label": "HOUSE_DOOR_NO",
+          "required": true,
+          "type": "house_number",
+          "onEdit": false,
+          "reg_ex": "^(?!0+$)(?!0.0+$)([0-9a-zA-Z ]{1,}$|[0-9a-zA-Z]{1}[0-9a-zA-Z -.,&:_\\/]{0,}[0-9a-zA-Z]{1}$)"
+        },
+        {
+          "label": "BUSINESS_NAME",
+          "required": false,
+          "type": "business_name",
+          "onEdit": false
+        },
+        {
+          "label": "SUITE_FLOOR_DOOR_NO",
+          "required": false,
+          "type": [
+            "suit_floor_door_no"
+          ],
+          "onEdit": false
+        },
+        {
+          "label": "STREET",
+          "type": "address_line1",
+          "required": true,
+          "onEdit": false
+        },
+        {
+          "label": "CITY",
+          "type": "address_line2",
+          "required": true,
+          "onEdit": false
+        },
+        {
+          "label": "POSTCODE",
+          "type": "postcode",
+          "required": true,
+          "onChangeCheck": true,
+          "onEdit": false
+        }
+      ],
+      "Hotel": [
+        {
+          "label": "HOUSE_DOOR_NO",
+          "required": true,
+          "type": "house_number",
+          "onEdit": false,
+          "reg_ex": "^(?!0+$)(?!0.0+$)([0-9a-zA-Z ]{1,}$|[0-9a-zA-Z]{1}[0-9a-zA-Z -.,&:_\\/]{0,}[0-9a-zA-Z]{1}$)"
+        },
+        {
+          "label": "HOTEL_NAME",
+          "required": false,
+          "type": "hotel_name",
+          "onEdit": false
+        },
+        {
+          "label": "ROOM_FLOOR",
+          "type": [
+            "room_floor"
+          ],
+          "required": false,
+          "onEdit": false
+        },
+        {
+          "label": "STREET",
+          "type": "address_line1",
+          "required": true,
+          "onEdit": false
+        },
+        {
+          "label": "CITY",
+          "type": "address_line2",
+          "required": true,
+          "onEdit": false
+        },
+        {
+          "label": "POSTCODE",
+          "type": "postcode",
+          "required": true,
+          "onChangeCheck": true,
+          "onEdit": false
+        }
+      ],
+      "Others": [
+        {
+          "label": "HOUSE_DOOR_NO",
+          "required": true,
+          "type": "house_number",
+          "onEdit": false,
+          "reg_ex": "^(?!0+$)(?!0.0+$)([0-9a-zA-Z ]{1,}$|[0-9a-zA-Z]{1}[0-9a-zA-Z -.,&:_\\/]{0,}[0-9a-zA-Z]{1}$)"
+        },
+        {
+          "label": "APT_SUITE_FLOOR_DOOR_NO",
+          "type": [
+            "apt_suit_floor_door_no"
+          ],
+          "required": false,
+          "onEdit": false
+        },
+        {
+          "label": "BUSINESS_BUILDING_NAME",
+          "type": "building_name",
+          "required": false,
+          "onEdit": false
+        },
+        {
+          "label": "STREET",
+          "type": "address_line1",
+          "required": true,
+          "onEdit": false
+        },
+        {
+          "label": "CITY",
+          "type": "address_line2",
+          "required": true,
+          "onEdit": false
+        },
+        {
+          "label": "POSTCODE",
+          "type": "postcode",
+          "required": true,
+          "onChangeCheck": true,
+          "onEdit": false
+        }
+      ]
+    },
+    "additional_info": [
+      {
+        "label": "ADDITIONAL_ADDRESS_INFORMATION",
+        "required": false,
+        "type": "additional_info",
+        "onEdit": false
+      }
+    ],
+    "additional_common_fields": [
+      {
+        "label": "ADDRESS_LABEL",
+        "required": false,
+        "type": "label",
+        "onEdit": false,
+        "suggestions": [
+          "Home",
+          "Office",
+          "Other"
+        ]
+      },
+      {
+        "label": "INSTRUCTION_FOR_DELIVERY_PERSON",
+        "required": false,
+        "type": "delivery_instructions",
+        "onEdit": false,
+        "modified_ui": true
+      }
+    ],
+    "reversed_mapping_rules": {
+      "Hotel": [],
+      "House": [],
+      "Apartment": [],
+      "Office": []
+    },
+    "address_country_configs": {
+      "1": {
+        "latitude": "55.378051",
+        "longitude": "-3.435973",
+        "FULL_ADDRESS_MAPPING": {
+          "House": "${house_number} ${address_line1}, ${address_line2}, ${postcode}",
+          "Hotel": "${house_number} ${address_line1}, ${address_line2}, ${postcode}",
+          "Apartment": "${house_number} ${address_line1}, ${address_line2}, ${postcode}",
+          "Office": "${house_number} ${address_line1}, ${address_line2}, ${postcode}",
+          "Others": "${house_number} ${address_line1}, ${address_line2}, ${postcode}",
+          "Default": "${house_number} ${address_line1}, ${address_line2}, ${postcode}"
+        }
+      }
+    },
+    "map_radius": "200",
+    "flatExclude": [
+      "house_number",
+      "address_line1",
+      "address_line2",
+      "postcode",
+      "additional_info",
+      "label",
+      "delivery_instructions",
+      "entry_code",
+      "latitude",
+      "location_accuracy",
+      "longitude",
+      "instructions",
+      "place_id",
+      "building_type",
+      "entry_code"
+    ]
+  },
+  "dynamic_order_tracking_config": [
+    {
+      "component": "ViewComponent",
+      "status": "ENABLED",
+      "platform": "FOODHUB",
+      "props": {
+        "text": "Discover our TV ads while you're waiting",
+        "customTextStyle": {
+          "fontSize": 18
+        },
+        "customViewStyle": {
+          "marginTop": 15,
+          "marginHorizontal": 10
+        },
+        "fontFamily": "BOLD",
+        "icon": "TV",
+        "iconSize": 22
+      }
+    },
+    {
+      "component": "ImageComponent",
+      "status": "ENABLED",
+      "platform": "FOODHUB",
+      "props": {
+        "imageUrl": "https://t2s-android.s3.amazonaws.com/foodhub/Promotional%20Banners/Mobile/Creative_Promotional_banner.jpg",
+        "linkingUrl": "https://www.youtube.com/watch?v=6SyYdaEaSvM",
+        "webImageUrl": "https://t2s-android.s3.amazonaws.com/foodhub/Promotional%20Banners/Web/1060%20x180.png"
+      }
+    },
+    {
+      "component": "OrderTrackingWidget",
+      "status": "ENABLED"
+    },
+    {
+      "component": "CouponPromotion",
+      "status": "ENABLED"
+    },
+    {
+      "component": "LiveTrackingMap",
+      "status": "ENABLED"
+    },
+    {
+      "component": "OrderStatusAnimation",
+      "status": "ENABLED"
+    },
+    {
+      "component": "MapTracker",
+      "status": "ENABLED"
+    },
+    {
+      "component": "CustomerExperience",
+      "status": "ENABLED"
+    },
+    {
+      "component": "OrderExperience",
+      "status": "ENABLED"
+    },
+    {
+      "component": "ReceiveOffers",
+      "status": "ENABLED"
+    },
+    {
+      "component": "JoinBetaView",
+      "status": "ENABLED"
+    }
+  ],
+  "fallback": null,
+  "postcode": {
+    "message": "The :attribute format is invalid",
+    "min_length": "2",
+    "max_length": "45",
+    "fusion_reg_ex": "([a-z]{1}[a-y]{0,1}[0-9]{1,2})([ ]{0,})([0-9]{1}[a-z]{2}$)|([a-z]{1}[0-9]{1}[a-w]{1})([ ]{0,})([0-9]{1}[a-z]{2}$)|([a-z]{1}[a-y][0-9]{1}[a-y])([ ]{0,})([0-9]{1}[a-z]{2}$)|((gir)([ ]{0,})(0aa)$)|((bfpo)([ ]{0,})[0-9]{1,4}$)|((bfpo)([ ]{0,})(c/o([ ]{0,})[0-9]{1,3})$)|(([a-z]{4})([ ]{0,})(1zz)$)",
+    "reg_ex": "[a-zA-Z0-9 ]{2,45}$"
+  }
+}

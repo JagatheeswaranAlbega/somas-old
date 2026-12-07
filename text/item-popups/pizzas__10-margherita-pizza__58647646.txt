@@ -1,0 +1,87 @@
+PIZZAS > Margherita Pizza > 10" Margherita Pizza (58647646)
+
+10" Margherita Pizza
+7.99
+Please select the extra toppings
+Optional
+Sun Dried Tomato
+1.50
+Fresh Tomato
+1.50
+Aubergine
+1.50
+Garlic
+1.50
+Mushroom
+1.50
+Onion
+1.50
+Sweet Corn
+1.50
+Green Olives
+1.50
+Mix Peppers
+1.50
+Pineapple
+1.50
+Roasted Courgette
+1.50
+Steam Broccoli
+1.50
+Donor Meat
+1.50
+Meatballs
+1.50
+Beef
+1.50
+Sausage
+1.50
+Hot Dog
+1.50
+Pepperoni
+1.50
+Salami
+1.50
+Turkey
+1.50
+Ham
+1.50
+Chicken
+1.50
+Prawns
+1.50
+Tuna
+1.50
+Anchovies
+1.50
+Calamari
+1.50
+Garlic Oil
+1.50
+Chips
+1.50
+Pine Nuts
+1.50
+Rocket Salad
+1.50
+Olive Oil
+1.50
+Please select the extras, if required
+Optional
+Extra Cheese
+1.00
+BBQ Dip
+0.50
+Garlic Mayo Dip
+0.50
+Sweet Chilli Dip
+0.50
+Ketchup Dip
+0.50
+Chilli Dip
+0.50
+Burger Dip
+0.50
+1
+ADD
+7.99

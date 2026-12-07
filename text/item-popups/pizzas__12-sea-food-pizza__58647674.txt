@@ -1,0 +1,87 @@
+PIZZAS > Sea Food Pizza > 12" Sea Food Pizza (58647674)
+
+12" Sea Food Pizza
+12.99
+Please select the extra toppings
+Optional
+Sun Dried Tomato
+2.50
+Fresh Tomato
+2.50
+Aubergine
+2.50
+Garlic
+2.50
+Mushroom
+2.50
+Onion
+2.50
+Sweet Corn
+2.50
+Green Olives
+2.50
+Mix Peppers
+2.50
+Pineapple
+2.50
+Roasted Courgette
+2.50
+Steam Broccoli
+2.50
+Donor Meat
+2.50
+Meatballs
+2.50
+Beef
+2.50
+Sausage
+2.50
+Hot Dog
+2.50
+Pepperoni
+2.50
+Salami
+2.50
+Turkey
+2.50
+Ham
+2.50
+Chicken
+2.50
+Prawns
+2.50
+Tuna
+2.50
+Anchovies
+2.50
+Calamari
+2.50
+Garlic Oil
+2.50
+Chips
+2.50
+Pine Nuts
+2.50
+Rocket Salad
+2.50
+Olive Oil
+2.50
+Please select the extras, if required
+Optional
+Extra Cheese
+1.00
+BBQ Dip
+0.50
+Garlic Mayo Dip
+0.50
+Sweet Chilli Dip
+0.50
+Ketchup Dip
+0.50
+Chilli Dip
+0.50
+Burger Dip
+0.50
+1
+ADD
+12.99

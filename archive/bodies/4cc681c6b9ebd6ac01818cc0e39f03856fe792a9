@@ -1,0 +1,137 @@
+{
+    "pizza": {
+        "title": "Delicious Pizzas in <location name> | Order Your Favorite Pizza at <takeaway name>",
+        "description": "Are you craving a mouthwatering pizza? Choose from our delectable range of pizzas at <takeaway name> in <location name>. Order online now and experience pizza perfection.",
+        "keywords": "pizza takeaway near me, pizza delivery near me, best pizza delivery near me, pizza delivery nearby, cheapest pizza delivery near me, pizza in <location name>, order pizza from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "burgers": {
+        "title": "Best Burgers in <location name> | Enjoy a Delicious Variety of Burgers at <takeaway name>",
+        "description": "Are you craving a mouthwatering burger? Indulge in our delectable range of burgers, expertly crafted to satisfy your taste buds. Order online from <takeaway name> in <location name> and treat yourself to a delightful meal.",
+        "keywords": "burger delivery near me, burger takeaway near me, cheeseburger delivery near me, food near me burgers, chicken burger delivery near me, burgers in <location name>, order burgers from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "kebabs": {
+        "title": "Flavorful Kebabs in <location name> | Discover Authentic Kebabs at <takeaway name>",
+        "description": "Experience the true taste of tradition with our succulent kebabs. Made with premium ingredients, our kebabs at <takeaway name> in <location name> are a delight you don't want to miss. Order online now!",
+        "keywords": "best kebab near me, kebab delivery near me, kebab takeaway near me, kebab shop near me delivery, best kebab takeaway near me, order kebab near me, , kebabs in <location name>, order kebabs from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "garlic-bread": {
+        "title": "Irresistible Garlic Bread in <location name> | Freshly Baked at <takeaway name>",
+        "description": "Add a touch of garlic goodness to your meal with our freshly baked garlic bread. Served hot and flavourful, <takeaway name> in <location name> offers the perfect side to complement your dish. Order online for a convenient dining experience.",
+        "keywords": "garlic bread near me, cheesy garlic bread near me, garlic bread in <location name>, order garlic bread from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "wraps": {
+        "title": "Wholesome Wraps in <location name> | Healthy and Delicious at <takeaway name>",
+        "description": "Enjoy a wholesome meal with our selection of delicious wraps. Packed with nutritious ingredients, <takeaway name> in <location name> offers a delightful dining experience. Order online and savour the goodness today!",
+        "keywords": "kebab wrap near me, chicken wraps delivery, wrap delivery near me, wraps near me, wraps in <location name>, order wraps from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "parmesans": {
+        "title": "Parmesan Delights in <location name> | Cheesy Perfection at <takeaway name>",
+        "description": "Indulge in parmesan's rich and cheesy flavours at <takeaway name> in <location name>. Our dishes are carefully crafted to bring you the ultimate parmesan experience. Order online now and satisfy your cravings.",
+        "keywords": "chicken parmesan near me, parmesan near me, chicken parm near me, parmesan delivery, parmesan in <location name>, order parmesan from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "calzone-pizzas": {
+        "title": "Crispy Calzone in <location name> | A Fusion of Flavors at <takeaway name>",
+        "description": "Treat yourself to a crispy and delightful calzone at <takeaway name> in <location name>. Order online and enjoy the deliciousness.",
+        "keywords": "calzone delivery near me, calzone delivery, best calzone near me, calzone places near me, calzone restaurant near me, calzone in <location name>, order calzone from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "meal-deals": {
+        "title": "Irresistible Meal Deals in <location name> | Great Value at <takeaway name>",
+        "description": "Explore our tempting meal deals at <takeaway name> in <location name>. Enjoy a satisfying feast without breaking the bank. Order online and save today!",
+        "keywords": "meal deals near me, dinner deals near me, lunch deals near me, food deals near me, pub meal deals near me, two course meal deals near me, meal deals in <location name>, order meal deals from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "fried-chicken": {
+        "title": "Finger-Lickin' Good Fried Chicken in <location name> | <takeaway name>",
+        "description": "Indulge in the crispiest and juiciest fried chicken at <takeaway name> in <location name>. Order online for a delightful chicken experience.",
+        "keywords": "fried chicken shop near me, fried chicken near me, halal fried chicken near me, southern fried chicken near me, uk fried chicken near me, fried chicken in <location name>, order fried chicken from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "side-dishes": {
+        "title": "Perfect Complements | Delicious Side Dishes at <takeaway name> in <location name>",
+        "description": "Complete your meal with our delectable side dishes at <takeaway name> in <location name>. Order online and elevate your dining experience.",
+        "keywords": "side dish order online, side dish delivery, side dishes in <location name>, order side dishes from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "meat-and-chips": {
+        "title": "Meat and Chips Delight in <location name> | <takeaway name>",
+        "description": "Enjoy a hearty combination of meat and chips at <takeaway name> in <location name>. Order online and savour the deliciousness.",
+        "keywords": "kebab meat and chips near me, meat and chips near me, meat and chips in <location name>, order meat and chips from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "kids-meal": {
+        "title": "Kids' Favorites | Fun and Tasty Kids' Meal at <takeaway name> in <location name>",
+        "description": "Treat your little ones to our delightful kids' meals at <takeaway name> in <location name>. Order online and make mealtime enjoyable.",
+        "keywords": "kids meal delivery, kids meal near me, kids meal in <location name>, order kids meal from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "dosa-items-vegeterian": {
+        "title": "Authentic Dosa Items | Vegetarian Delights at <takeaway name> in <location name>",
+        "description": "Dive into the world of authentic vegetarian dosa items at <takeaway name> in <location name>. Order online and savour the South Indian flavours.",
+        "keywords": "buy vegan food online , vegetarian online delivery, vegan in <location name>, order vegan from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "biriyani-meal": {
+        "title": "Biriyani Meal in <location name> | Biryani Delivery Near Me",
+        "description": "A flavourful rice dish with a blend of spices and ingredients | Order Online from <takeaway name> in <location name> for a mouthwatering taste.",
+        "keywords": "Biryani shop near me, Briyani near me, Order Briyani online, Briyani in <location name>, order Briyani from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "milkshakes": {
+        "title": "Milkshake Takeaways and Restaurants Delivering Near Me",
+        "description": "Looking for Milkshakes near you in <location name>? Order milkshakes online from the best restaurants in <location name> and get Milkshakes delivered to your door.",
+        "keywords": "milkshakes near me, milkshake delivery near me, best milkshakes near me, milkshake shop near me, milkshake in <location name>, order milkshake from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "ice-creams": {
+        "title": "Order Ice Cream and Takeaway Online at <location name>",
+        "description": "Looking for Ice Cream near you in <location name>? Order ice cream online from the best restaurant in your <location name> and get ice cream delivered to your door.",
+        "keywords": "ice cream delivery near me, best ice cream near me, icecream shop near me, ice cream in <location name>, order ice cream from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "salad": {
+        "title": "Salad Delivery in <location name> | Salad Takeaway Near Me",
+        "description": "Order salad online and get them delivered to your door; look no further.",
+        "keywords": "salad delivery near me, best salad near me, salad restaurant near me, salad takeaway near me, good salads near me, salads in <location name>, order salads from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "cake": {
+        "title": "Cake Takeaways and Restaurants Delivering Near Me",
+        "description": "In the mood for a fantastic cake? Order online from the best local dessert restaurant in your area and get fresh food delivered to your door.",
+        "keywords": "cake delivery near me, best cake near me, cake restaurant near me, cake takeaway near me, good cakes near me, cake shop near me home delivery, cake order online near me, cakes in <location name>, order cakes from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "drinks": {
+        "title": "Top Rated Drink Takeaways in <location name>",
+        "description": "If you're craving ordering drink delivery in <location name>, look no further. Order drinks in <takeaway name> and get them delivered.",
+        "keywords": "soft drinks delivery near me, cold drink delivery near me, drinks delivery near me, best drinks near me, drinks restaurant near me, drinks takeaway near me, good drinks near me, drinks in <location name>, order drinks from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "appetizers": {
+        "title": "Appetising Starters | Explore Our Appetizers at <takeaway name> in <location name>",
+        "description": "Kickstart your meal with our mouthwatering appetisers at <takeaway name> in <location name>. Order online now!",
+        "keywords": "appetizers, appetizers near me, appetizers in <location name>, <takeaway name> in <location name>, takeaway, restaurant, appetizers in <location name>, order appetizers from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "platters": {
+        "title": "Extravagant Platters in <location name> | Shareable Feasts at <takeaway name>",
+        "description": "Experience a feast with platters at <takeaway name> in <location name>. Order online and share the joy with your loved ones.",
+        "keywords": "platters, platters near me, platters in <location name>, <takeaway name> in <location name>, takeaway, restaurant, platters in <location name>, order platters from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "noodles": {
+        "title": "Order your favorite Noodles in <location name> | <takeaway name>",
+        "description": "Order your favourite noodles from <takeaway name> in <location name>. Cooked in authentic sauces, fresh food delivered hot. Choose your favourite dish now and order online.",
+        "keywords": "noodles order online, noodles delivery near me, noodles in <location name>, order noodles from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "korma-dishes": {
+        "title": "Order your favorite Korma Dishes in <location name> | <takeaway name>",
+        "description": "Order your favourite korma dishes from <takeaway name> in <location name>. Cooked in authentic sauces, fresh food delivered hot. Choose your favourite dish now and order online.",
+        "keywords": "korma dishes delivery near me, korma dishes  delivery near me, korma dishes in <location name>, order korma dishes from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "tandoori-specials": {
+        "title": "Order your favorite Tandoori Specials in <location name> | <takeaway name>",
+        "description": "Order your favourite tandoori specials from <takeaway name> in <location name>. Cooked in authentic sauces, fresh food delivered hot. Choose your favourite dish now and order online.",
+        "keywords": "tandoori delivery near me, tandoor online order, tandooeri specials in <location name>, order tandoori specials from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "sundries": {
+        "title": "Order your favorite Sundries in <location name> | <takeaway name>",
+        "description": "Order your favourite sundries from <takeaway name> in <location name>. Cooked in authentic sauces, fresh food delivered hot. Choose your favourite dish now and order online.",
+        "keywords": "best sundries order, sundries delivery near me, sundries in <location name>, order sundries from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "curry-dishes": {
+        "title": "Order your favorite Curry Dishes in <location name> | <takeaway name>",
+        "description": "Order your favourite curry dishes from <takeaway name> in <location name>. Cooked in authentic sauces, fresh food delivered hot. Choose your favourite dish now and order online.",
+        "keywords": "indian curry takeaways near me, curry dishes in <location name>, order curry dishes from <takeaway name>, <takeaway name> in <location name>"
+    },
+    "default": {
+        "title": "Order your favorite <category name> in <location name> | <takeaway name>",
+        "description": "Craving a <category name>? Whether it's lunch or dinner, we offer an incredible variety of <category name> that will tantalize your taste buds. Order your favourites from <takeaway name> in <location name> now.",
+        "keywords": "<category name>, <takeaway name>, <takeaway name> in <location name>, order food online, restaurant, takeaway near me, <category name> in <takeaway name>, order <category name> from <takeaway name>, <takeaway name> in <location name>"
+    }
+}

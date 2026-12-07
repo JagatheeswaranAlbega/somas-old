@@ -1,0 +1,2479 @@
+{
+  "data": {
+    "1": {
+      "advanced_discounts_toggle": {
+        "enable": true
+      },
+      "discovery_screen_recent_orders": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "hygiene_rating": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "total_savings": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "ada_chat_bot": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "discovery_page_re_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "takeaway_menu_recent_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "show_recommendation": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "show_play_store_rating_left_menu": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "live_tracking": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "native_app": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "foodhub_wallet": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "contactless_delivery": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "saved_cards": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "apple_pay": {
+        "status": "DISABLED",
+        "options": {
+          "apple_review_takeaway": [
+            816299,
+            811111
+          ]
+        }
+      },
+      "code_push_silent": {
+        "status": "ENABLED",
+        "options": {
+          "9.8": {
+            "status": "ENABLED"
+          },
+          "9.9": {
+            "status": "ENABLED"
+          },
+          "9.10": {
+            "status": "DISABLED"
+          },
+          "9.11": {
+            "status": "ENABLED"
+          },
+          "9.12": {
+            "status": "ENABLED"
+          },
+          "9.13": {
+            "status": "ENABLED"
+          },
+          "9.14": {
+            "status": "ENABLED"
+          },
+          "9.15": {
+            "status": "ENABLED"
+          },
+          "9.16": {
+            "status": "ENABLED"
+          }
+        }
+      },
+      "basket_recommendation": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "consumer_cancel_request": {
+        "status": "ENABLED",
+        "options": {
+          "wait_time_after_order_accepted": 180,
+          "pre_order_cancellation_duration": 3600,
+          "allowed_refund_upto": 3600
+        }
+      },
+      "segment_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "braze_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "zoho_desk": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "haptic_feedback": {
+        "status": "ENABLED",
+        "options": {
+          "addon_added": "impactLight",
+          "order_placed": "notificationSuccess",
+          "item_added": "impactLight",
+          "takeaway_item_clicked": "impactLight",
+          "add_to_basket_without_item_selected": "impactLight",
+          "add_on_not_selected": "notificationError",
+          "text_input_error": "notificationError"
+        }
+      },
+      "takeaway_cuisine_list": {
+        "status": "ENABLED",
+        "options": {
+          "cuisine_list_count": 20
+        }
+      },
+      "chat_bot_duration": {
+        "status": "ENABLED",
+        "options": {
+          "duration": 0
+        }
+      },
+      "showPreChatForms": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "basket_items_reminder": {
+        "enable": true,
+        "schedule_mins": 5
+      },
+      "orderTypeForCoupon": {
+        "enable": false
+      },
+      "google_pay": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "google_pay_3ds": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "express_pay": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "referral_campaign": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "showTips_UI": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ERROR_LOG_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_EVENT_LOG_ENABLED": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "campaign_enabled": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "order_type_toggle": {
+        "status": "ENABLED",
+        "enable": true,
+        "options": {
+          "default": "delivery"
+        }
+      },
+      "skip_store_status": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "skip_home_store_status": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "store_endpoint_hit_durations": {
+        "interval": 5
+      },
+      "store_api_optimisation": {
+        "enable": false
+      },
+      "item_image_zoom": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "liveBackgroundTracking": {
+        "enable": false,
+        "options": {
+          "enableInAndroid": false,
+          "enableInIos": false
+        }
+      },
+      "css_toggle": {
+        "enable": true
+      },
+      "microsoft_login": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "guest_checkout": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "show_menu_with_preorder_for_future_date": {
+        "enable": true,
+        "options": {
+          "stores": [
+            866773,
+            866776,
+            868561,
+            871308,
+            871141,
+            851836,
+            868561,
+            866783
+          ]
+        }
+      },
+      "add_new_card": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "show_Schdule_option": {
+        "enable": true
+      },
+      "site_cookies": {
+        "enable": true
+      },
+      "google_one_tap": {
+        "enable": false
+      },
+      "merge_account": {
+        "enable": false
+      },
+      "disable_edit_mail": {
+        "enable": true
+      },
+      "magic_link": {
+        "enable": true,
+        "magic_link_configs": {
+          "magic_link_resend_gap": 30,
+          "magic_link_expiry_time": 30,
+          "magic_link_resend_count": 3,
+          "magic_link_expiry_duration": 15,
+          "magic_link_polling_gap": 7
+        }
+      },
+      "password_login": {
+        "enable": false
+      },
+      "review_management": {
+        "enable": true,
+        "noOfDays": 14
+      },
+      "apple_siginin_web": {
+        "enable": true
+      },
+      "apple_signin_native": {
+        "enable": true
+      },
+      "show_store_closed_banner": {
+        "status": "ENABLED"
+      },
+      "hide_snappy_options": {
+        "enable": true
+      },
+      "supported_card_networks": {
+        "networks": [
+          "DISCOVER",
+          "JCB",
+          "MASTERCARD",
+          "VISA"
+        ]
+      },
+      "item_prep_time": {
+        "enable": true
+      },
+      "nearBySuggestions": {
+        "enable": false,
+        "no_of_suggestions": 4
+      },
+      "enable_guest_details_auto_fill": {
+        "enable": true
+      },
+      "group_ordering": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "takeaway_status_check_on_view_basket": {
+        "enable": false
+      },
+      "is_new_dine_in_flow": {
+        "enable": true
+      },
+      "cart_item_validator": {
+        "enable": true,
+        "frequency": 60000
+      },
+      "show_coupon_error_popup": {
+        "enable": true
+      },
+      "address_display_format": "{number} {street}, {town}",
+      "tip_config_values": {
+        "status": "ENABLED",
+        "type": "percentage",
+        "options": [
+          5,
+          10,
+          15
+        ]
+      },
+      "loyalty_add_to_wallet_config": {
+        "enable": true
+      },
+      "routing_config": {
+        "primary": "osrm",
+        "fallback": "directions-api",
+        "osrmTimeoutMs": 4000,
+        "directionsApiTimeoutMs": 6000,
+        "enabled": true
+      },
+      "polyline_color": "#D82927"
+    },
+    "2": {
+      "advanced_discounts_toggle": {
+        "enable": true
+      },
+      "discovery_screen_recent_orders": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "hygiene_rating": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "total_savings": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "ada_chat_bot": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "discovery_page_re_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "takeaway_menu_recent_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "show_recommendation": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "show_play_store_rating_left_menu": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "live_tracking": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "native_app": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "foodhub_wallet": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "contactless_delivery": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "saved_cards": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "apple_pay": {
+        "status": "DISABLED",
+        "options": {
+          "apple_review_takeaway": [
+            816299,
+            811111
+          ]
+        }
+      },
+      "code_push_silent": {
+        "status": "ENABLED",
+        "options": {
+          "9.8": {
+            "status": "ENABLED"
+          },
+          "9.9": {
+            "status": "ENABLED"
+          },
+          "9.10": {
+            "status": "DISABLED"
+          },
+          "9.11": {
+            "status": "ENABLED"
+          },
+          "9.12": {
+            "status": "ENABLED"
+          },
+          "9.13": {
+            "status": "ENABLED"
+          },
+          "9.14": {
+            "status": "ENABLED"
+          },
+          "9.15": {
+            "status": "ENABLED"
+          },
+          "9.16": {
+            "status": "ENABLED"
+          }
+        }
+      },
+      "consumer_cancel_request": {
+        "status": "ENABLED",
+        "options": {
+          "wait_time_after_order_accepted": 180,
+          "pre_order_cancellation_duration": 3600,
+          "allowed_refund_upto": 3600
+        }
+      },
+      "segment_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "braze_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "zoho_desk": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "haptic_feedback": {
+        "status": "ENABLED",
+        "options": {
+          "addon_added": "impactLight",
+          "order_placed": "notificationSuccess",
+          "item_added": "impactLight",
+          "takeaway_item_clicked": "impactLight",
+          "add_to_basket_without_item_selected": "impactLight",
+          "add_on_not_selected": "notificationError",
+          "text_input_error": "notificationError"
+        }
+      },
+      "takeaway_cuisine_list": {
+        "status": "ENABLED",
+        "options": {
+          "cuisine_list_count": 20
+        }
+      },
+      "chat_bot_duration": {
+        "status": "ENABLED",
+        "options": {
+          "duration": 0
+        }
+      },
+      "showPreChatForms": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "basket_items_reminder": {
+        "enable": true,
+        "schedule_mins": 5
+      },
+      "orderTypeForCoupon": {
+        "enable": false
+      },
+      "google_pay": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "google_pay_3ds": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "express_pay": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "referral_campaign": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "showTips_UI": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ERROR_LOG_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_EVENT_LOG_ENABLED": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "campaign_enabled": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "order_type_toggle": {
+        "status": "ENABLED",
+        "enable": true,
+        "options": {
+          "default": "delivery"
+        }
+      },
+      "skip_store_status": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "skip_home_store_status": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "store_endpoint_hit_durations": {
+        "interval": 5
+      },
+      "store_api_optimisation": {
+        "enable": false
+      },
+      "item_image_zoom": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "liveBackgroundTracking": {
+        "enable": false,
+        "options": {
+          "enableInAndroid": false,
+          "enableInIos": false
+        }
+      },
+      "css_toggle": {
+        "enable": true
+      },
+      "microsoft_login": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "guest_checkout": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "show_menu_with_preorder_for_future_date": {
+        "enable": true,
+        "options": {
+          "stores": [
+            866773,
+            866776,
+            868561,
+            871308,
+            871141,
+            851836,
+            868561,
+            866783
+          ]
+        }
+      },
+      "group_ordering": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "add_new_card": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "show_Schdule_option": {
+        "enable": true
+      },
+      "site_cookies": {
+        "enable": true
+      },
+      "google_one_tap": {
+        "enable": false
+      },
+      "merge_account": {
+        "enable": false
+      },
+      "disable_edit_mail": {
+        "enable": true
+      },
+      "magic_link": {
+        "enable": true,
+        "magic_link_configs": {
+          "magic_link_resend_gap": 30,
+          "magic_link_expiry_time": 30,
+          "magic_link_resend_count": 3,
+          "magic_link_expiry_duration": 15,
+          "magic_link_polling_gap": 7
+        }
+      },
+      "password_login": {
+        "enable": false
+      },
+      "review_management": {
+        "enable": true,
+        "noOfDays": 14
+      },
+      "apple_siginin_web": {
+        "enable": true
+      },
+      "apple_signin_native": {
+        "enable": true
+      },
+      "show_store_closed_banner": {
+        "status": "ENABLED"
+      },
+      "hide_snappy_options": {
+        "enable": true
+      },
+      "supported_card_networks": {
+        "networks": [
+          "AMEX",
+          "DISCOVER",
+          "JCB",
+          "MASTERCARD",
+          "VISA"
+        ]
+      },
+      "item_prep_time": {
+        "enable": false
+      },
+      "nearBySuggestions": {
+        "enable": false,
+        "no_of_suggestions": 4
+      },
+      "enable_guest_details_auto_fill": {
+        "enable": true
+      },
+      "takeaway_status_check_on_view_basket": {
+        "enable": false
+      },
+      "is_new_dine_in_flow": {
+        "enable": true
+      },
+      "cart_item_validator": {
+        "enable": true,
+        "frequency": 60000
+      },
+      "show_coupon_error_popup": {
+        "enable": true
+      },
+      "address_display_format": "{number} {street}, {town}",
+      "tip_config_values": {
+        "status": "ENABLED",
+        "type": "percentage",
+        "options": [
+          5,
+          10,
+          15
+        ]
+      },
+      "loyalty_add_to_wallet_config": {
+        "enable": true
+      }
+    },
+    "3": {
+      "advanced_discounts_toggle": {
+        "enable": true
+      },
+      "discovery_screen_recent_orders": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "hygiene_rating": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "total_savings": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "ada_chat_bot": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "discovery_page_re_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "takeaway_menu_recent_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "show_recommendation": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "show_play_store_rating_left_menu": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "live_tracking": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "native_app": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "foodhub_wallet": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "contactless_delivery": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "saved_cards": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "apple_pay": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "code_push_silent": {
+        "status": "ENABLED",
+        "options": {
+          "9.8": {
+            "status": "ENABLED"
+          },
+          "9.9": {
+            "status": "ENABLED"
+          },
+          "9.10": {
+            "status": "DISABLED"
+          },
+          "9.11": {
+            "status": "ENABLED"
+          },
+          "9.12": {
+            "status": "ENABLED"
+          },
+          "9.13": {
+            "status": "ENABLED"
+          },
+          "9.14": {
+            "status": "ENABLED"
+          },
+          "9.15": {
+            "status": "ENABLED"
+          },
+          "9.16": {
+            "status": "ENABLED"
+          }
+        }
+      },
+      "consumer_cancel_request": {
+        "status": "ENABLED",
+        "options": {
+          "wait_time_after_order_accepted": 180,
+          "pre_order_cancellation_duration": 3600,
+          "allowed_refund_upto": 3600
+        }
+      },
+      "segment_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "braze_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "zoho_desk": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "haptic_feedback": {
+        "status": "ENABLED",
+        "options": {
+          "addon_added": "impactLight",
+          "order_placed": "notificationSuccess",
+          "item_added": "impactLight",
+          "takeaway_item_clicked": "impactLight",
+          "add_to_basket_without_item_selected": "impactLight",
+          "add_on_not_selected": "notificationError",
+          "text_input_error": "notificationError"
+        }
+      },
+      "takeaway_cuisine_list": {
+        "status": "ENABLED",
+        "options": {
+          "cuisine_list_count": 20
+        }
+      },
+      "chat_bot_duration": {
+        "status": "ENABLED",
+        "options": {
+          "duration": 0
+        }
+      },
+      "showPreChatForms": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "basket_items_reminder": {
+        "enable": true,
+        "schedule_mins": 5
+      },
+      "orderTypeForCoupon": {
+        "enable": false
+      },
+      "google_pay": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "google_pay_3ds": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "express_pay": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "referral_campaign": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "showTips_UI": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ERROR_LOG_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_EVENT_LOG_ENABLED": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "campaign_enabled": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "order_type_toggle": {
+        "status": "DISABLED",
+        "enable": false,
+        "options": {
+          "default": "delivery"
+        }
+      },
+      "skip_store_status": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "skip_home_store_status": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "store_endpoint_hit_durations": {
+        "interval": 5
+      },
+      "store_api_optimisation": {
+        "enable": false
+      },
+      "item_image_zoom": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "liveBackgroundTracking": {
+        "enable": false,
+        "options": {
+          "enableInAndroid": false,
+          "enableInIos": false
+        }
+      },
+      "css_toggle": {
+        "enable": true
+      },
+      "microsoft_login": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "guest_checkout": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "show_menu_with_preorder_for_future_date": {
+        "enable": true,
+        "options": {
+          "stores": [
+            866773,
+            866776,
+            868561,
+            871308,
+            871141,
+            851836,
+            868561,
+            866783
+          ]
+        }
+      },
+      "group_ordering": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "add_new_card": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "show_Schdule_option": {
+        "enable": true
+      },
+      "site_cookies": {
+        "enable": true
+      },
+      "google_one_tap": {
+        "enable": false
+      },
+      "merge_account": {
+        "enable": false
+      },
+      "disable_edit_mail": {
+        "enable": true
+      },
+      "magic_link": {
+        "enable": true,
+        "magic_link_configs": {
+          "magic_link_resend_gap": 30,
+          "magic_link_expiry_time": 30,
+          "magic_link_resend_count": 3,
+          "magic_link_expiry_duration": 15,
+          "magic_link_polling_gap": 7
+        }
+      },
+      "password_login": {
+        "enable": false
+      },
+      "review_management": {
+        "enable": true,
+        "noOfDays": 14
+      },
+      "apple_siginin_web": {
+        "enable": true
+      },
+      "apple_signin_native": {
+        "enable": true
+      },
+      "show_store_closed_banner": {
+        "status": "ENABLED"
+      },
+      "hide_snappy_options": {
+        "enable": true
+      },
+      "supported_card_networks": {
+        "networks": [
+          "AMEX",
+          "DISCOVER",
+          "JCB",
+          "MASTERCARD",
+          "VISA"
+        ]
+      },
+      "item_prep_time": {
+        "enable": false
+      },
+      "nearBySuggestions": {
+        "enable": false,
+        "no_of_suggestions": 4
+      },
+      "enable_guest_details_auto_fill": {
+        "enable": true
+      },
+      "takeaway_status_check_on_view_basket": {
+        "enable": false
+      },
+      "is_new_dine_in_flow": {
+        "enable": true
+      },
+      "cart_item_validator": {
+        "enable": true,
+        "frequency": 60000
+      },
+      "show_coupon_error_popup": {
+        "enable": true
+      },
+      "address_display_format": "{number} {street}, {town}",
+      "tip_config_values": {
+        "status": "ENABLED",
+        "type": "percentage",
+        "options": [
+          5,
+          10,
+          15
+        ]
+      },
+      "loyalty_add_to_wallet_config": {
+        "enable": true
+      }
+    },
+    "4": {
+      "advanced_discounts_toggle": {
+        "enable": true
+      },
+      "discovery_screen_recent_orders": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "hygiene_rating": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "total_savings": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "ada_chat_bot": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "discovery_page_re_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "takeaway_menu_recent_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "show_recommendation": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "show_play_store_rating_left_menu": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "live_tracking": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "native_app": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "foodhub_wallet": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "contactless_delivery": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "saved_cards": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "apple_pay": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "code_push_silent": {
+        "status": "ENABLED",
+        "options": {
+          "9.8": {
+            "status": "ENABLED"
+          },
+          "9.9": {
+            "status": "ENABLED"
+          },
+          "9.10": {
+            "status": "DISABLED"
+          },
+          "9.11": {
+            "status": "ENABLED"
+          },
+          "9.12": {
+            "status": "ENABLED"
+          },
+          "9.13": {
+            "status": "ENABLED"
+          },
+          "9.14": {
+            "status": "ENABLED"
+          },
+          "9.15": {
+            "status": "ENABLED"
+          },
+          "9.16": {
+            "status": "ENABLED"
+          }
+        }
+      },
+      "consumer_cancel_request": {
+        "status": "ENABLED",
+        "options": {
+          "wait_time_after_order_accepted": 180,
+          "pre_order_cancellation_duration": 3600,
+          "allowed_refund_upto": 3600
+        }
+      },
+      "segment_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "braze_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "zoho_desk": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "haptic_feedback": {
+        "status": "ENABLED",
+        "options": {
+          "addon_added": "impactLight",
+          "order_placed": "notificationSuccess",
+          "item_added": "impactLight",
+          "takeaway_item_clicked": "impactLight",
+          "add_to_basket_without_item_selected": "impactLight",
+          "add_on_not_selected": "notificationError",
+          "text_input_error": "notificationError"
+        }
+      },
+      "takeaway_cuisine_list": {
+        "status": "ENABLED",
+        "options": {
+          "cuisine_list_count": 20
+        }
+      },
+      "chat_bot_duration": {
+        "status": "ENABLED",
+        "options": {
+          "duration": 0
+        }
+      },
+      "showPreChatForms": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "basket_items_reminder": {
+        "enable": true,
+        "schedule_mins": 5
+      },
+      "orderTypeForCoupon": {
+        "enable": false
+      },
+      "google_pay": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "google_pay_3ds": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "express_pay": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "referral_campaign": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "showTips_UI": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ERROR_LOG_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_EVENT_LOG_ENABLED": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "campaign_enabled": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "order_type_toggle": {
+        "status": "DISABLED",
+        "enable": false,
+        "options": {
+          "default": "delivery"
+        }
+      },
+      "skip_store_status": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "skip_home_store_status": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "store_endpoint_hit_durations": {
+        "interval": 5
+      },
+      "store_api_optimisation": {
+        "enable": false
+      },
+      "item_image_zoom": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "liveBackgroundTracking": {
+        "enable": false,
+        "options": {
+          "enableInAndroid": false,
+          "enableInIos": false
+        }
+      },
+      "css_toggle": {
+        "enable": true
+      },
+      "microsoft_login": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "guest_checkout": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "show_menu_with_preorder_for_future_date": {
+        "enable": true,
+        "options": {
+          "stores": [
+            866773,
+            866776,
+            868561,
+            871308,
+            871141,
+            851836,
+            868561,
+            866783
+          ]
+        }
+      },
+      "group_ordering": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "add_new_card": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "show_Schdule_option": {
+        "enable": true
+      },
+      "site_cookies": {
+        "enable": true
+      },
+      "google_one_tap": {
+        "enable": false
+      },
+      "merge_account": {
+        "enable": false
+      },
+      "disable_edit_mail": {
+        "enable": true
+      },
+      "magic_link": {
+        "enable": true,
+        "magic_link_configs": {
+          "magic_link_resend_gap": 30,
+          "magic_link_expiry_time": 30,
+          "magic_link_resend_count": 3,
+          "magic_link_expiry_duration": 15,
+          "magic_link_polling_gap": 7
+        }
+      },
+      "password_login": {
+        "enable": false
+      },
+      "review_management": {
+        "enable": true,
+        "noOfDays": 14
+      },
+      "apple_siginin_web": {
+        "enable": true
+      },
+      "apple_signin_native": {
+        "enable": true
+      },
+      "show_store_closed_banner": {
+        "status": "ENABLED"
+      },
+      "hide_snappy_options": {
+        "enable": true
+      },
+      "supported_card_networks": {
+        "networks": [
+          "AMEX",
+          "DISCOVER",
+          "JCB",
+          "MASTERCARD",
+          "VISA"
+        ]
+      },
+      "item_prep_time": {
+        "enable": false
+      },
+      "nearBySuggestions": {
+        "enable": false,
+        "no_of_suggestions": 4
+      },
+      "enable_guest_details_auto_fill": {
+        "enable": true
+      },
+      "takeaway_status_check_on_view_basket": {
+        "enable": false
+      },
+      "is_new_dine_in_flow": {
+        "enable": true
+      },
+      "cart_item_validator": {
+        "enable": true,
+        "frequency": 60000
+      },
+      "show_coupon_error_popup": {
+        "enable": true
+      },
+      "address_display_format": "{number} {street}, {town}",
+      "tip_config_values": {
+        "status": "ENABLED",
+        "type": "percentage",
+        "options": [
+          5,
+          10,
+          15
+        ]
+      },
+      "loyalty_add_to_wallet_config": {
+        "enable": true
+      }
+    },
+    "7": {
+      "advanced_discounts_toggle": {
+        "enable": true
+      },
+      "discovery_screen_recent_orders": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "hygiene_rating": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "total_savings": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "ada_chat_bot": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "discovery_page_re_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "takeaway_menu_recent_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "show_recommendation": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "show_play_store_rating_left_menu": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "live_tracking": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "native_app": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "foodhub_wallet": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "contactless_delivery": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "saved_cards": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "apple_pay": {
+        "status": "DISABLED",
+        "options": {
+          "apple_review_takeaway": [
+            816299,
+            811111
+          ]
+        }
+      },
+      "code_push_silent": {
+        "status": "ENABLED",
+        "options": {
+          "9.8": {
+            "status": "ENABLED"
+          },
+          "9.9": {
+            "status": "ENABLED"
+          },
+          "9.10": {
+            "status": "DISABLED"
+          },
+          "9.11": {
+            "status": "ENABLED"
+          },
+          "9.12": {
+            "status": "ENABLED"
+          },
+          "9.13": {
+            "status": "ENABLED"
+          },
+          "9.14": {
+            "status": "ENABLED"
+          },
+          "9.15": {
+            "status": "ENABLED"
+          },
+          "9.16": {
+            "status": "ENABLED"
+          }
+        }
+      },
+      "consumer_cancel_request": {
+        "status": "ENABLED",
+        "options": {
+          "wait_time_after_order_accepted": 180,
+          "pre_order_cancellation_duration": 3600,
+          "allowed_refund_upto": 3600
+        }
+      },
+      "segment_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "braze_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "zoho_desk": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "haptic_feedback": {
+        "status": "ENABLED",
+        "options": {
+          "addon_added": "impactLight",
+          "order_placed": "notificationSuccess",
+          "item_added": "impactLight",
+          "takeaway_item_clicked": "impactLight",
+          "add_to_basket_without_item_selected": "impactLight",
+          "add_on_not_selected": "notificationError",
+          "text_input_error": "notificationError"
+        }
+      },
+      "takeaway_cuisine_list": {
+        "status": "ENABLED",
+        "options": {
+          "cuisine_list_count": 20
+        }
+      },
+      "chat_bot_duration": {
+        "status": "ENABLED",
+        "options": {
+          "duration": 0
+        }
+      },
+      "showPreChatForms": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "basket_items_reminder": {
+        "enable": true,
+        "schedule_mins": 5
+      },
+      "orderTypeForCoupon": {
+        "enable": false
+      },
+      "google_pay": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "google_pay_3ds": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "express_pay": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "referral_campaign": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "showTips_UI": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ERROR_LOG_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_EVENT_LOG_ENABLED": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "campaign_enabled": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "order_type_toggle": {
+        "status": "ENABLED",
+        "enable": true,
+        "options": {
+          "default": "delivery"
+        }
+      },
+      "skip_store_status": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "skip_home_store_status": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "store_endpoint_hit_durations": {
+        "interval": 5
+      },
+      "store_api_optimisation": {
+        "enable": false
+      },
+      "item_image_zoom": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "liveBackgroundTracking": {
+        "enable": false,
+        "options": {
+          "enableInAndroid": false,
+          "enableInIos": false
+        }
+      },
+      "css_toggle": {
+        "enable": true
+      },
+      "microsoft_login": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "guest_checkout": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "show_menu_with_preorder_for_future_date": {
+        "enable": true,
+        "options": {
+          "stores": [
+            866773,
+            866776,
+            868561,
+            871308,
+            871141,
+            851836,
+            868561,
+            866783
+          ]
+        }
+      },
+      "group_ordering": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "add_new_card": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "show_Schdule_option": {
+        "enable": true
+      },
+      "site_cookies": {
+        "enable": true
+      },
+      "google_one_tap": {
+        "enable": false
+      },
+      "merge_account": {
+        "enable": false
+      },
+      "disable_edit_mail": {
+        "enable": true
+      },
+      "magic_link": {
+        "enable": true,
+        "magic_link_configs": {
+          "magic_link_resend_gap": 30,
+          "magic_link_expiry_time": 30,
+          "magic_link_resend_count": 3,
+          "magic_link_expiry_duration": 15,
+          "magic_link_polling_gap": 7
+        }
+      },
+      "password_login": {
+        "enable": false
+      },
+      "review_management": {
+        "enable": true,
+        "noOfDays": 14
+      },
+      "apple_siginin_web": {
+        "enable": true
+      },
+      "apple_signin_native": {
+        "enable": true
+      },
+      "show_store_closed_banner": {
+        "status": "ENABLED"
+      },
+      "hide_snappy_options": {
+        "enable": true
+      },
+      "supported_card_networks": {
+        "networks": [
+          "AMEX",
+          "DISCOVER",
+          "JCB",
+          "MASTERCARD",
+          "VISA"
+        ]
+      },
+      "item_prep_time": {
+        "enable": true
+      },
+      "nearBySuggestions": {
+        "enable": false,
+        "no_of_suggestions": 4
+      },
+      "enable_guest_details_auto_fill": {
+        "enable": true
+      },
+      "log_payment_clicks": {
+        "status": "ENABLED"
+      },
+      "takeaway_status_check_on_view_basket": {
+        "enable": false
+      },
+      "is_new_dine_in_flow": {
+        "enable": true
+      },
+      "cart_item_validator": {
+        "enable": true,
+        "frequency": 60000
+      },
+      "show_coupon_error_popup": {
+        "enable": true
+      },
+      "address_display_format": "{number} {street}, {town}",
+      "tip_config_values": {
+        "status": "ENABLED",
+        "type": "percentage",
+        "options": [
+          5,
+          10,
+          15
+        ]
+      },
+      "loyalty_add_to_wallet_config": {
+        "enable": true
+      }
+    },
+    "8": {
+      "advanced_discounts_toggle": {
+        "enable": true
+      },
+      "discovery_screen_recent_orders": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "hygiene_rating": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "total_savings": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "ada_chat_bot": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "discovery_page_re_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "takeaway_menu_recent_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "show_recommendation": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "show_play_store_rating_left_menu": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "live_tracking": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "native_app": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "foodhub_wallet": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "contactless_delivery": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "saved_cards": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "apple_pay": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "code_push_silent": {
+        "status": "ENABLED",
+        "options": {
+          "9.8": {
+            "status": "ENABLED"
+          },
+          "9.9": {
+            "status": "ENABLED"
+          },
+          "9.10": {
+            "status": "DISABLED"
+          },
+          "9.11": {
+            "status": "ENABLED"
+          },
+          "9.12": {
+            "status": "ENABLED"
+          },
+          "9.13": {
+            "status": "ENABLED"
+          },
+          "9.14": {
+            "status": "ENABLED"
+          },
+          "9.15": {
+            "status": "ENABLED"
+          },
+          "9.16": {
+            "status": "ENABLED"
+          }
+        }
+      },
+      "consumer_cancel_request": {
+        "status": "ENABLED",
+        "options": {
+          "wait_time_after_order_accepted": 180,
+          "pre_order_cancellation_duration": 3600,
+          "allowed_refund_upto": 3600
+        }
+      },
+      "segment_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "braze_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "zoho_desk": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "haptic_feedback": {
+        "status": "ENABLED",
+        "options": {
+          "addon_added": "impactLight",
+          "order_placed": "notificationSuccess",
+          "item_added": "impactLight",
+          "takeaway_item_clicked": "impactLight",
+          "add_to_basket_without_item_selected": "impactLight",
+          "add_on_not_selected": "notificationError",
+          "text_input_error": "notificationError"
+        }
+      },
+      "takeaway_cuisine_list": {
+        "status": "ENABLED",
+        "options": {
+          "cuisine_list_count": 20
+        }
+      },
+      "chat_bot_duration": {
+        "status": "ENABLED",
+        "options": {
+          "duration": 0
+        }
+      },
+      "showPreChatForms": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "basket_items_reminder": {
+        "enable": true,
+        "schedule_mins": 5
+      },
+      "orderTypeForCoupon": {
+        "enable": false
+      },
+      "google_pay": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "google_pay_3ds": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "express_pay": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "referral_campaign": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "showTips_UI": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ERROR_LOG_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_EVENT_LOG_ENABLED": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "campaign_enabled": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "order_type_toggle": {
+        "status": "ENABLED",
+        "enable": true,
+        "options": {
+          "default": "delivery"
+        }
+      },
+      "skip_store_status": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "skip_home_store_status": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "store_endpoint_hit_durations": {
+        "interval": 5
+      },
+      "store_api_optimisation": {
+        "enable": false
+      },
+      "item_image_zoom": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "liveBackgroundTracking": {
+        "enable": false,
+        "options": {
+          "enableInAndroid": false,
+          "enableInIos": false
+        }
+      },
+      "css_toggle": {
+        "enable": true
+      },
+      "microsoft_login": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "guest_checkout": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "show_menu_with_preorder_for_future_date": {
+        "enable": true,
+        "options": {
+          "stores": [
+            866773,
+            866776,
+            868561,
+            871308,
+            871141,
+            851836,
+            868561,
+            866783
+          ]
+        }
+      },
+      "group_ordering": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "add_new_card": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "show_Schdule_option": {
+        "enable": true
+      },
+      "site_cookies": {
+        "enable": true
+      },
+      "google_one_tap": {
+        "enable": false
+      },
+      "merge_account": {
+        "enable": false
+      },
+      "disable_edit_mail": {
+        "enable": true
+      },
+      "magic_link": {
+        "enable": true,
+        "magic_link_configs": {
+          "magic_link_resend_gap": 30,
+          "magic_link_expiry_time": 30,
+          "magic_link_resend_count": 3,
+          "magic_link_expiry_duration": 15,
+          "magic_link_polling_gap": 7
+        }
+      },
+      "password_login": {
+        "enable": false
+      },
+      "review_management": {
+        "enable": true,
+        "noOfDays": 14
+      },
+      "apple_siginin_web": {
+        "enable": true
+      },
+      "apple_signin_native": {
+        "enable": true
+      },
+      "show_store_closed_banner": {
+        "status": "ENABLED"
+      },
+      "hide_snappy_options": {
+        "enable": true
+      },
+      "supported_card_networks": {
+        "networks": [
+          "AMEX",
+          "DISCOVER",
+          "JCB",
+          "MASTERCARD",
+          "VISA"
+        ]
+      },
+      "item_prep_time": {
+        "enable": false
+      },
+      "nearBySuggestions": {
+        "enable": false,
+        "no_of_suggestions": 4
+      },
+      "enable_guest_details_auto_fill": {
+        "enable": true
+      },
+      "takeaway_status_check_on_view_basket": {
+        "enable": false
+      },
+      "is_new_dine_in_flow": {
+        "enable": true
+      },
+      "cart_item_validator": {
+        "enable": true,
+        "frequency": 60000
+      },
+      "show_coupon_error_popup": {
+        "enable": true
+      },
+      "address_display_format": "{number} {street}, {town}",
+      "tip_config_values": {
+        "status": "ENABLED",
+        "type": "percentage",
+        "options": [
+          5,
+          10,
+          15
+        ]
+      },
+      "loyalty_add_to_wallet_config": {
+        "enable": true
+      }
+    },
+    "9": {
+      "advanced_discounts_toggle": {
+        "enable": true
+      },
+      "discovery_screen_recent_orders": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "hygiene_rating": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "total_savings": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "ada_chat_bot": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "discovery_page_re_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "takeaway_menu_recent_order": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "show_recommendation": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "show_play_store_rating_left_menu": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "live_tracking": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "native_app": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "foodhub_wallet": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "contactless_delivery": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "saved_cards": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "apple_pay": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "code_push_silent": {
+        "status": "ENABLED",
+        "options": {
+          "9.8": {
+            "status": "ENABLED"
+          },
+          "9.9": {
+            "status": "ENABLED"
+          },
+          "9.10": {
+            "status": "DISABLED"
+          },
+          "9.11": {
+            "status": "ENABLED"
+          },
+          "9.12": {
+            "status": "ENABLED"
+          },
+          "9.13": {
+            "status": "ENABLED"
+          },
+          "9.14": {
+            "status": "ENABLED"
+          },
+          "9.15": {
+            "status": "ENABLED"
+          },
+          "9.16": {
+            "status": "ENABLED"
+          }
+        }
+      },
+      "consumer_cancel_request": {
+        "status": "ENABLED",
+        "options": {
+          "wait_time_after_order_accepted": 180,
+          "pre_order_cancellation_duration": 3600,
+          "allowed_refund_upto": 3600
+        }
+      },
+      "segment_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "braze_enabled": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "zoho_desk": {
+        "status": "ENABLED",
+        "options": null
+      },
+      "haptic_feedback": {
+        "status": "ENABLED",
+        "options": {
+          "addon_added": "impactLight",
+          "order_placed": "notificationSuccess",
+          "item_added": "impactLight",
+          "takeaway_item_clicked": "impactLight",
+          "add_to_basket_without_item_selected": "impactLight",
+          "add_on_not_selected": "notificationError",
+          "text_input_error": "notificationError"
+        }
+      },
+      "takeaway_cuisine_list": {
+        "status": "ENABLED",
+        "options": {
+          "cuisine_list_count": 20
+        }
+      },
+      "chat_bot_duration": {
+        "status": "ENABLED",
+        "options": {
+          "duration": 0
+        }
+      },
+      "showPreChatForms": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "basket_items_reminder": {
+        "enable": true,
+        "schedule_mins": 5
+      },
+      "orderTypeForCoupon": {
+        "enable": false
+      },
+      "google_pay": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "google_pay_3ds": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "express_pay": {
+        "status": "DISABLED",
+        "options": null
+      },
+      "referral_campaign": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "showTips_UI": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ERROR_LOG_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_EVENT_LOG_ENABLED": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "campaign_enabled": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "order_type_toggle": {
+        "status": "ENABLED",
+        "enable": true,
+        "options": {
+          "default": "delivery"
+        }
+      },
+      "skip_store_status": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "skip_home_store_status": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "store_endpoint_hit_durations": {
+        "interval": 5
+      },
+      "store_api_optimisation": {
+        "enable": false
+      },
+      "item_image_zoom": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "liveBackgroundTracking": {
+        "enable": false,
+        "options": {
+          "enableInAndroid": false,
+          "enableInIos": false
+        }
+      },
+      "css_toggle": {
+        "enable": true
+      },
+      "microsoft_login": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "guest_checkout": {
+        "status": "DISABLED",
+        "enable": true
+      },
+      "show_menu_with_preorder_for_future_date": {
+        "enable": true,
+        "options": {
+          "stores": [
+            866773,
+            866776,
+            868561,
+            871308,
+            871141,
+            851836,
+            868561,
+            866783
+          ]
+        }
+      },
+      "group_ordering": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "add_new_card": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "show_Schdule_option": {
+        "enable": true
+      },
+      "site_cookies": {
+        "enable": true
+      },
+      "google_one_tap": {
+        "enable": false
+      },
+      "merge_account": {
+        "enable": false
+      },
+      "disable_edit_mail": {
+        "enable": true
+      },
+      "magic_link": {
+        "enable": true,
+        "magic_link_configs": {
+          "magic_link_resend_gap": 30,
+          "magic_link_expiry_time": 30,
+          "magic_link_resend_count": 3,
+          "magic_link_expiry_duration": 15,
+          "magic_link_polling_gap": 7
+        }
+      },
+      "password_login": {
+        "enable": false
+      },
+      "review_management": {
+        "enable": true,
+        "noOfDays": 14
+      },
+      "apple_siginin_web": {
+        "enable": true
+      },
+      "apple_signin_native": {
+        "enable": true
+      },
+      "show_store_closed_banner": {
+        "status": "ENABLED"
+      },
+      "hide_snappy_options": {
+        "enable": true
+      },
+      "supported_card_networks": {
+        "networks": [
+          "AMEX",
+          "DISCOVER",
+          "JCB",
+          "MASTERCARD",
+          "VISA"
+        ]
+      },
+      "item_prep_time": {
+        "enable": false
+      },
+      "nearBySuggestions": {
+        "enable": false,
+        "no_of_suggestions": 4
+      },
+      "enable_guest_details_auto_fill": {
+        "enable": true
+      },
+      "takeaway_status_check_on_view_basket": {
+        "enable": false
+      },
+      "is_new_dine_in_flow": {
+        "enable": true
+      },
+      "cart_item_validator": {
+        "enable": true,
+        "frequency": 60000
+      },
+      "show_coupon_error_popup": {
+        "enable": true
+      },
+      "address_display_format": "{number} {street}, {town}",
+      "tip_config_values": {
+        "status": "ENABLED",
+        "type": "percentage",
+        "options": [
+          5,
+          10,
+          15
+        ]
+      },
+      "loyalty_add_to_wallet_config": {
+        "enable": true
+      }
+    },
+    "13": {
+      "showTips_UI": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_ERROR_LOG_ENABLED": {
+        "status": "ENABLED",
+        "enable": true
+      },
+      "HUBBOT_EVENT_LOG_ENABLED": {
+        "status": "DISABLED",
+        "enable": false
+      },
+      "address_display_format": "{number} {street}, {town}",
+      "tip_config_values": {
+        "status": "ENABLED",
+        "type": "percentage",
+        "options": [
+          5,
+          10,
+          15
+        ]
+      },
+      "loyalty_add_to_wallet_config": {
+        "1": {
+          "enable": true
+        },
+        "2": {
+          "enable": true
+        },
+        "3": {
+          "enable": true
+        },
+        "4": {
+          "enable": true
+        },
+        "7": {
+          "enable": true
+        },
+        "189": {
+          "enable": true
+        }
+      }
+    },
+    "107": {
+      "is_new_dine_in_flow": {
+        "enable": true
+      },
+      "cart_item_validator": {
+        "enable": true,
+        "frequency": 60000
+      },
+      "show_coupon_error_popup": {
+        "enable": true
+      },
+      "address_display_format": "{number} {street}, {town}",
+      "tip_config_values": {
+        "status": "ENABLED",
+        "type": "percentage",
+        "options": [
+          5,
+          10,
+          15
+        ]
+      },
+      "loyalty_add_to_wallet_config": {
+        "enable": true
+      }
+    }
+  }
+}

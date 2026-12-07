@@ -1,0 +1,22 @@
+html {
+	--primaryColor: #df4000;
+	--navColor: #000;
+	--bgImage: url(https://public.touch2success.com/static/1b3f30f44717f6261e87aac5344bea7d/img/1684322493phpySBN3r.jpg);
+	--hvColor: #fff;
+}    
+.resp-body #root { background: var(--bgImage)center center / cover fixed no-repeat;}
+#header .navbar { background: var(--navColor);}
+.navbar .navbar-nav>li>a, .navbar .navbar-nav.navbar-right li>a { border-radius: 3px; }
+.dropdown-toggle:after { border-top-color: #fff; }
+#header .navbar-nav > li > a > span { color: #df4000; }
+#header .navbar-nav > li:hover > a > span { color: var(--hvColor); }
+#header .navbar-nav > li:hover > a { background: var(--primaryColor);}
+#detail_view_menu h3,.info-status h3,.card-title { color: var(--primaryColor)!important; }
+.navbar .navbar-nav > li svg { fill: #fff!important;}
+#detail_view_menu .category-card .resp-side-nav li a.active, #detail_view_menu .category-card .resp-side-nav li a:hover,.navbar .dropdown-menu .dropdown-item:hover { color: var(--primaryColor); }
+.navbar-light .navbar-toggler-icon { /*filter: brightness(0) invert(1);*/ }
+@media (max-width: 990px) {
+.takeaway_header_deliver_collection,#detail_view_section_1 .ant-select-selection--single { background: #fff; color: #333; }
+.takeaway_header_deliver_collection svg,.order-type .ant-select-selection svg { fill: #d12f2f; }
+#ordertype .ant-select-arrow svg { fill: #333!important; }
+}
